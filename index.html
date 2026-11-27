@@ -3,7 +3,7 @@
 <!-- Interviste Fiera – app del telefono in un unico file (generato da strumenti/costruisci_app.py). I campi della scheda sono nello script con id schema-scheda. -->
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-VVTRzSsISOrc2zA/8XnAf9KOnmEQe7qCFrMQCpzTZFE=' 'sha256-EMuToTPSYJrcOL2Y3uB25W4wLP0JmZ0E9xCNj4C15GU=' 'sha256-bC/LydW48yotiqCmy6ZaZKAKBmHlH8NyxVgkbK6AExM=' 'sha256-nXgIbfYtu03hH9mJDCHlpSwUbQJF3yHYXNihh7j1mXw=' 'sha256-0dqxe54SRrBVRi3hKIvfJxxUQpIA9LF9uoWXek10q94=' 'sha256-bna9o8oqfQkWjhmLbeF0P074UlkqOAmJkh3WGl9rMmI=' 'sha256-mmwqC5KSmUwwt+MzEMS2wculy49Rm5iITw/Ax4b7Vag=' 'sha256-hwVksVTLJal5nGiUXwmaCInLRWkAHsLLTBiLEeuI/68=' 'sha256-jvAyMjTSooxJzDDCwd1lTM1KYGElOC6WlfJP82vZgMc=' 'sha256-xNivlCXKH5r9vrm7NvMvsg9xDE0PJpOzNIGi52L1aGo=' 'sha256-sjdsNrHvNfObz2DBzWSdZRCgIcl1b5M1ofhxSoN6pRY=' 'sha256-Fog4vmyLGq7mhRjYaUxcAdJqUKgAq+CsTdZ7qo7eQxY=' 'sha256-SZcAUWGfdCdYCGkl4WfXskRowuqaqSU/pGmancajX14=' 'sha256-s4mKvZxmN/L6xq7nlpEsGvHHxcw1GgoscwGf5cD+Ho0=' 'sha256-Qg0C0HMipaIDaOQfsqxbFJ74/NIPhjgxqbkJWaprErk=' 'sha256-Ft/LO+/cRzBxTQaMa9oFeDgzpHXlAq+/VGiWdaCgUmE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-VVTRzSsISOrc2zA/8XnAf9KOnmEQe7qCFrMQCpzTZFE=' 'sha256-EMuToTPSYJrcOL2Y3uB25W4wLP0JmZ0E9xCNj4C15GU=' 'sha256-S5nG5dvEYYpcdoJj7lsIPW0+nO2cs4i3SDbBCb/+3x0=' 'sha256-PqG9z1dyJK2w6mwcAjlHnEeTSi4EQXI4XZLuKw1wx9Y=' 'sha256-0dqxe54SRrBVRi3hKIvfJxxUQpIA9LF9uoWXek10q94=' 'sha256-bna9o8oqfQkWjhmLbeF0P074UlkqOAmJkh3WGl9rMmI=' 'sha256-sDMUvs7/UQlZ4Te/NcxxXzXTMhar3GORbyM3+hCoi6Q=' 'sha256-hwVksVTLJal5nGiUXwmaCInLRWkAHsLLTBiLEeuI/68=' 'sha256-jvAyMjTSooxJzDDCwd1lTM1KYGElOC6WlfJP82vZgMc=' 'sha256-xNivlCXKH5r9vrm7NvMvsg9xDE0PJpOzNIGi52L1aGo=' 'sha256-sjdsNrHvNfObz2DBzWSdZRCgIcl1b5M1ofhxSoN6pRY=' 'sha256-Fog4vmyLGq7mhRjYaUxcAdJqUKgAq+CsTdZ7qo7eQxY=' 'sha256-SZcAUWGfdCdYCGkl4WfXskRowuqaqSU/pGmancajX14=' 'sha256-s4mKvZxmN/L6xq7nlpEsGvHHxcw1GgoscwGf5cD+Ho0=' 'sha256-Qg0C0HMipaIDaOQfsqxbFJ74/NIPhjgxqbkJWaprErk=' 'sha256-ak71d78Z1bLFUjtdh9LoVkx45CI7YHZg3R8D2n5JBwQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <title>Interviste Fiera</title>
   <meta name="theme-color" content="#0F1115" media="(prefers-color-scheme: dark)">
@@ -561,7 +561,10 @@ form { display: flex; flex-direction: column; gap: 8px; }
 .campo-nota textarea { min-height: 64px; background: transparent; border-style: dashed; }
 .obbligatorio { color: var(--accent-testo); margin-left: 3px; }
 .suggerimento { font-weight: 400; color: var(--t3); font-size: 0.8125rem; }
-input[type="text"], input[type="email"], input[type="tel"], textarea {
+.campo > .suggerimento { display: block; margin-top: 6px; }
+input[type="datetime-local"], input[type="date"], input[type="time"] { -webkit-appearance: none; appearance: none; display: block; text-align: left; }
+input[type="datetime-local"]::-webkit-date-and-time-value { text-align: left; }
+input[type="text"], input[type="email"], input[type="tel"], input[type="datetime-local"], input[type="date"], input[type="time"], textarea {
   width: 100%; font: inherit; font-size: max(16px, 1rem); color: var(--t1);
   background: var(--s2); border: 1px solid var(--bordo-forte); border-radius: var(--r-c);
   padding: 12px 14px; min-height: var(--tocco); transition: border-color .12s, box-shadow .12s;
@@ -700,9 +703,38 @@ input[readonly] { color: var(--t3); }
 .riepilogo.testo dd { font-size: 0.9375rem; font-weight: 400; text-align: right; }
 
 /* ---------------- Info: prezzi e rete commerciale ---------------- */
-.schede-info { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: var(--s1); border-radius: 999px; }
+.schede-info { display: grid; grid-template-columns: 1fr 1.25fr 1.1fr; gap: 4px; padding: 4px; background: var(--s1); border-radius: 999px; }
 .scheda-info { display: flex; align-items: center; justify-content: center; min-height: 40px; border-radius: 999px; color: var(--t2); text-decoration: none; font-weight: 600; font-size: 0.9375rem; }
 .scheda-info[aria-selected="true"] { background: var(--s3); color: var(--t1); }
+@media (max-width: 380px) { .scheda-info { font-size: 0.8125rem; } }
+.bandiera { display: inline-block; width: 1.5em; height: 1em; object-fit: cover; border-radius: 3px; vertical-align: -0.12em; margin-right: 8px; box-shadow: 0 0 0 1px var(--bordo); flex: none; }
+.lavori-in-corso { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; min-height: 46vh; padding: 32px 20px; background: var(--s1); border-radius: var(--r-q); }
+.lavori-in-corso .icona { width: 72px; height: 72px; color: var(--att); stroke-width: 1.4; }
+.lavori-in-corso strong { font-size: 1.375rem; font-weight: 700; }
+.lavori-in-corso span { color: var(--t2); }
+/* Calendario */
+.cal { gap: 8px; }
+.cal-testa { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.cal-testa h2 { font-size: 1.125rem; font-weight: 650; text-transform: capitalize; }
+.cal-freccia { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--s2); color: var(--t1); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.cal-freccia .icona { width: 20px; height: 20px; }
+.cal-freccia.dopo .icona { transform: rotate(180deg); }
+.cal-settimana, .cal-griglia { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.cal-settimana span { text-align: center; font-size: 0.75rem; font-weight: 600; color: var(--t3); padding: 4px 0; }
+.cal-giorno-btn { position: relative; aspect-ratio: 1 / 1; min-height: 40px; border: 0; border-radius: 12px; background: transparent; color: var(--t1); font: inherit; font-size: 0.9375rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; }
+.cal-giorno-btn.fuori { color: var(--t3); opacity: .55; }
+.cal-giorno-btn.oggi { box-shadow: inset 0 0 0 1.5px var(--accent-testo); color: var(--accent-testo); font-weight: 700; }
+.cal-giorno-btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg); box-shadow: none; font-weight: 700; }
+.cal-punti { display: flex; gap: 3px; height: 6px; }
+.cal-punti i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent-testo); }
+.cal-giorno-btn[aria-pressed="true"] .cal-punti i { background: var(--accent-fg); }
+.cal-comandi { display: flex; justify-content: center; }
+.cal-giornata { display: flex; flex-direction: column; gap: 10px; }
+.cal-giornata h2 { font-size: 1.0625rem; font-weight: 650; text-transform: capitalize; }
+.cal-ora { flex: none; min-width: 52px; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--accent-testo); align-self: center; }
+.meta-appuntamento { color: var(--accent-testo); }
+.cal-modulo { display: flex; flex-direction: column; gap: 12px; max-height: 62vh; overflow-y: auto; }
+.cal-modulo .campo { display: flex; flex-direction: column; gap: 6px; }
 .barra-info { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .barra-info input[type="search"] { flex: 1 1 220px; min-width: 0; min-height: 48px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--bordo-forte); background: var(--s1); color: var(--t1); font: inherit; font-size: 1rem; }
 .spunta-info { display: inline-flex; align-items: center; gap: 8px; font-size: 0.9375rem; color: var(--t2); }
@@ -11136,7 +11168,7 @@ window.APP_CONFIG = {
   modalita: "file",
 
   nomeApp: "Interviste Fiera",
-  versioneApp: "1.7.11",
+  versioneApp: "1.8.0",
 
   // Indirizzo delle funzioni del server, relativo alla pagina dell'app (/app/ -> /api/).
   server: {
@@ -11173,8 +11205,8 @@ window.APP_CONFIG = {
 </script>
   <script id="schema-scheda">
 window.SCHEDA_SCHEMA = {
-  "versione": 3,
-  "nota": "Unica fonte dei campi della scheda: la usano l'app e il gestionale. Dopo il segno = deve restare JSON valido (niente commenti). Ricavata dalla scheda CONTATTI cartacea. Opzioni dei campi: 'stile' ('priorita' = colore di priorita' sulle schede, 'livello' = indicatore a tacche; la prima opzione e' la piu' alta), 'obbligatorio', 'dipendeDa' (mostra il campo solo se un altro campo ha un certo valore), 'filtro' (filtro nel gestionale), 'colonna' (colonna nell'elenco del gestionale), 'nota' (campo di note facoltativo in fondo alla sezione: non conta nella completezza della scheda). Il nome 'sp' e' un nome interno senza spazi: non cambiarlo.",
+  "versione": 4,
+  "nota": "Unica fonte dei campi della scheda: la usano l'app e il gestionale. Dopo il segno = deve restare JSON valido (niente commenti). Ricavata dalla scheda CONTATTI cartacea. Opzioni dei campi: 'stile' ('priorita' = colore di priorita' sulle schede, 'livello' = indicatore a tacche; la prima opzione e' la piu' alta), 'obbligatorio', 'dipendeDa' (mostra il campo solo se un altro campo ha un certo valore), 'filtro' (filtro nel gestionale), 'colonna' (colonna nell'elenco del gestionale), 'nota' (campo di note facoltativo: non conta nella completezza della scheda), 'facoltativo' (campo che non conta nella completezza), 'aiuto' (testo di esempio dentro il campo). Tipo 'dataora' = giorno e ora (AAAA-MM-GGTHH:MM, ora del telefono). Il nome 'sp' e' un nome interno senza spazi: non cambiarlo.",
   "titoloScheda": ["azienda", "nome"],
   "sezioni": [
     {
@@ -11188,6 +11220,8 @@ window.SCHEDA_SCHEMA = {
         {"id": "paese", "etichetta": "Paese", "tipo": "testo", "obbligatorio": true, "sp": "Paese"},
         {"id": "email", "etichetta": "Email", "tipo": "email", "sp": "Email"},
         {"id": "telefono", "etichetta": "Telefono", "tipo": "telefono", "sp": "Telefono"},
+        {"id": "identificazione", "etichetta": "Identificazione", "tipo": "sceltamultipla", "filtro": true, "colonna": true, "opzioni": ["Potenziale cliente", "Fornitore", "Qualità/Regolatorio", "R&D", "Contatto già noto", "Cliente", "Lead", "Prospect"], "sp": "Identificazione"},
+        {"id": "identificazione_note", "etichetta": "Note sull'identificazione", "tipo": "testolungo", "nota": true, "aiuto": "Note sull'identificazione", "sp": "IdentificazioneNote"},
         {"id": "note_contatto", "etichetta": "Note", "tipo": "testolungo", "nota": true, "sp": "NoteContatto"}
       ]
     },
@@ -11196,6 +11230,7 @@ window.SCHEDA_SCHEMA = {
       "titolo": "Incontro",
       "campi": [
         {"id": "modalita", "etichetta": "Modalità", "tipo": "scelta", "filtro": true, "opzioni": ["On line", "Evento", "In fabbrica"], "sp": "Modalita"},
+        {"id": "appuntamento", "etichetta": "Appuntamento (giorno e ora)", "tipo": "dataora", "facoltativo": true, "sp": "Appuntamento"},
         {"id": "note_incontro", "etichetta": "Note", "tipo": "testolungo", "nota": true, "sp": "NoteIncontro"}
       ]
     },
@@ -11210,13 +11245,12 @@ window.SCHEDA_SCHEMA = {
       ]
     },
     {
-      "id": "identificazione",
-      "titolo": "Identificazione",
+      "id": "esperienza",
+      "titolo": "Esperienza",
       "campi": [
-        {"id": "identificazione", "etichetta": "Identificazione", "tipo": "sceltamultipla", "filtro": true, "colonna": true, "opzioni": ["Potenziale cliente", "Fornitore", "Qualità/Regolatorio", "Progetto", "Contatto già noto"], "sp": "Identificazione"},
         {"id": "esperienza", "etichetta": "Esperienza con il prodotto", "tipo": "scelta", "opzioni": ["Conosce bene / competenze mediche", "Conosce bene / competenze imprenditoriali, commerciali", "Non esperienza / campo nuovo", "Altre competenze"], "sp": "EsperienzaProdotto"},
         {"id": "conoscenza_assut", "etichetta": "Conoscenza Assut", "tipo": "scelta", "opzioni": ["Conosce Assut", "Assut come fabbricante/Progetti o altri marchi", "Mai conosciuto"], "sp": "ConoscenzaAssut"},
-        {"id": "interesse", "etichetta": "Livello di interesse e motivazione", "tipo": "scelta", "filtro": true, "colonna": true, "stile": "livello", "opzioni": ["Interesse forte e concreto", "Interessato / curioso", "Poco interessato"], "sp": "Interesse"},
+        {"id": "interesse", "etichetta": "Livello di interesse e motivazione", "tipo": "scelta", "filtro": true, "stile": "livello", "opzioni": ["Interesse forte e concreto", "Interessato / curioso", "Poco interessato"], "sp": "Interesse"},
         {"id": "concorrenza", "etichetta": "Conoscenza della concorrenza", "tipo": "scelta", "opzioni": ["Buona conoscenza", "Conoscenza parziale", "Non conosce"], "sp": "ConoscenzaConcorrenza"},
         {"id": "note_identificazione", "etichetta": "Note", "tipo": "testolungo", "nota": true, "sp": "NoteIdentificazione"}
       ]
@@ -11258,15 +11292,10 @@ window.SCHEDA_SCHEMA = {
         {"id": "registrazioni_conoscenza", "etichetta": "Conoscenza", "tipo": "scelta", "opzioni": ["Ottima conoscenza / ufficio interno", "Buona conoscenza / agenzia esterna", "Conoscenza superficiale", "Nessuna conoscenza"], "sp": "RegConoscenza"},
         {"id": "registrazioni_informazioni", "etichetta": "Informazioni sulle registrazioni", "tipo": "scelta", "opzioni": ["Complesse / lunghe", "Semplici / rapide", "Non ha esperienza"], "sp": "RegInformazioni"},
         {"id": "registrazioni_aspetti", "etichetta": "Aspetti registrazione", "tipo": "sceltamultipla", "opzioni": ["Assut proprietario", "Importatore obbligatorio", "Possibilità importazione pre-registrazione", "Etichettatura dedicata", "Visita ispettiva prevista"], "sp": "RegAspetti"},
-        {"id": "tempo_stimato", "etichetta": "Tempo stimato", "tipo": "scelta", "filtro": true, "opzioni": ["Più di un anno", "Entro 1 anno", "Pochi mesi"], "sp": "TempoStimato"},
+        {"id": "tempo_stimato", "etichetta": "Tempo stimato", "tipo": "scelta", "opzioni": ["Più di un anno", "Entro 1 anno", "Pochi mesi"], "sp": "TempoStimato"},
+        {"id": "registrazioni_esistenti", "etichetta": "Registrazioni esistenti", "tipo": "testolungo", "sp": "RegEsistenti"},
+        {"id": "registrazioni_esistenti_note", "etichetta": "Note sulle registrazioni esistenti", "tipo": "testolungo", "nota": true, "aiuto": "Note sulle registrazioni esistenti", "sp": "RegEsistentiNote"},
         {"id": "note_registrazioni", "etichetta": "Note", "tipo": "testolungo", "nota": true, "sp": "NoteRegistrazioni"}
-      ]
-    },
-    {
-      "id": "note",
-      "titolo": "Note",
-      "campi": [
-        {"id": "note_generali", "etichetta": "Note generali", "tipo": "testolungo", "sp": "NoteGenerali"}
       ]
     },
     {
@@ -12909,7 +12938,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
   function completamento(dati, schema) {
     let totale = 0, compilati = 0;
     for (const c of tuttiICampi(schema)) {
-      if (!campoVisibile(c, dati) || c.nota) continue; // le note di sezione sono facoltative: non contano
+      if (!campoVisibile(c, dati) || c.nota || c.facoltativo) continue; // note e campi facoltativi (es. appuntamento) non contano
       totale++;
       const v = dati[c.id];
       if (Array.isArray(v) ? v.length : (v !== undefined && v !== null && String(v).trim() !== "" && v !== false)) compilati++;
@@ -12963,9 +12992,31 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     emit(nome, dato) { for (const f of this._m.get(nome) || []) { try { f(dato); } catch (e) { console.error(e); } } }
   };
 
+  // Schede scritte con i campi di prima della 1.8.0: «Progetto» diventa «R&D» e le «Note generali» (sezione tolta)
+  // passano in fondo alla «Nota finale», con «Note generali:» davanti. Lo stesso fa il gestionale all'importazione.
+  // Restituisce i dati nuovi, oppure null se non c'è niente da cambiare.
+  function convertiDati(dati) {
+    if (!dati || typeof dati !== "object") return null;
+    const id = dati.identificazione;
+    const conProgetto = Array.isArray(id) && id.includes("Progetto");
+    const conNote = Object.prototype.hasOwnProperty.call(dati, "note_generali");
+    if (!conProgetto && !conNote) return null;
+    const out = { ...dati };
+    if (conProgetto) out.identificazione = [...new Set(id.map((x) => (x === "Progetto" ? "R&D" : x)))];
+    if (conNote) {
+      const ng = String(dati.note_generali == null ? "" : dati.note_generali).trim();
+      if (ng) {
+        const nf = String(out.nota_finale == null ? "" : out.nota_finale).trim();
+        out.nota_finale = (nf ? nf + "\n\n" : "") + "Note generali: " + ng;
+      }
+      delete out.note_generali;
+    }
+    return out;
+  }
+
   window.IF = window.IF || {};
   Object.assign(window.IF, {
-    eventi,
+    eventi, convertiDati,
     uuid, ErroreRete, ErroreAccesso, ErroreScheda, sleep,
     codiceBreve, dataOra, ora, giornoLungo, dimensione, tuttiICampi, campoVisibile, priorita, livello, completamento, titoloScheda, campiRemoti, escapeHtml
   });
@@ -13968,6 +14019,30 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     ? { bozza: "Bozza", in_coda: "Da esportare", inviata: "Esportata", importata: "Importata" }
     : { bozza: "Bozza", in_coda: "In coda", inviata: "Inviata", importata: "Importata" };
 
+  // ---------- Bandiere dei paesi (country-flag-icons 1.6.20, MIT): chiave = codice numerico ISO usato in Info ----------
+  const BANDIERE = {"008":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 90 60\"><path fill=\"#ED2024\" d=\"M0 0h90v60H0z\"/><path fill=\"#212121\" d=\"M32.5 12.2v16l7.1 2.5-5 4.9 2.4 3 5.3-5.5 1.2 2.3-3 4.9 3.6 5.6-1.8 2.6 2.8 3.6 2.7-3.7-1.5-2.6 3-5.8-2.7-4.6 1.2-2.3 5.2 5.5 2.5-2.9-5.2-5.1 7.2-2.6V12.2l-5.2 1.9-.1 3.8-3.3.3v-2.6l1.7-2.3 5.6-2.2-2.3-.4 1.4-1.2.9.4-.8-1.4L54 9l-1-1.1L47.5 9l1.4 1.1-3.8 4.9-3.8-4.8 1.3-1.1-5-1.2L36.2 9l-1.5-.4-.8 1.4.9-.6 1.6 1.1-2.3.5 5.5 2 1.6 2.3v2.9l-3.3-.3v-3.6z\"/><g fill=\"#212121\"><path d=\"M26.2 25h6.4v2.5h-6.4zM26.2 20.9h6.4v2.7h-6.4zM26.2 16.7h6.4v2.6h-6.4zM26.2 12.7h6.4v2.5h-6.4z\"/></g><g fill=\"#212121\"><path d=\"M57.4 25h6.4v2.5h-6.4zM57.4 20.9h6.4v2.7h-6.4zM57.4 16.7h6.4v2.6h-6.4zM57.4 12.7h6.4v2.5h-6.4z\"/></g><path fill=\"#212121\" d=\"M53.4 36.1h6.4V38h-6.4zM30.2 36.1h6.4V38h-6.4z\"/></svg>","012":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#41662E\" d=\"M0 0h513v342H0z\"/><path fill=\"#FFF\" d=\"M256.5 0H513v342H256.5z\"/><g fill=\"#D80027\"><path d=\"m341.5 105.3-29.4 40.4-47.5-15.4 29.4 40.4-29.4 40.4 47.5-15.4 29.4 40.4v-50l47.5-15.5-47.5-15.4z\"/><path d=\"M309.9 276.7c-58.5 0-106-47.5-106-106s47.5-106 106-106c18.3 0 35.4 4.6 50.4 12.7-23.5-23-55.7-37.2-91.2-37.2-72 0-130.4 58.4-130.4 130.4S197.1 301 269.1 301c35.5 0 67.7-14.2 91.2-37.2-14.9 8.2-32.1 12.9-50.4 12.9z\"/></g></svg>","032":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h512v342H0z\"/><path fill=\"#338AF3\" d=\"M0 0h512v114H0zM0 228h512v114H0z\"/><circle fill=\"#FFDA44\" stroke=\"#d6ab00\" stroke-width=\"5\" cx=\"256.5\" cy=\"171\" r=\"40\"/></svg>","036":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#00008b\" d=\"M0 0h513v342H0z\"/><g fill=\"#FFF\"><path d=\"m188 212.6 11 22.9 24.7-5.7-11 22.8 19.9 15.8-24.8 5.6.1 25.4-19.9-15.9-19.8 15.9.1-25.4-24.8-5.6 19.9-15.8-11.1-22.8 24.8 5.7zM385.9 241.1l5.2 10.9 11.8-2.7-5.3 10.9 9.5 7.5-11.8 2.6v12.2l-9.4-7.6-9.5 7.6.1-12.2-11.8-2.6 9.5-7.5-5.3-10.9 11.8 2.7zM337.3 125.1l5.2 10.9 11.8-2.7-5.3 10.9 9.5 7.5-11.8 2.7v12.1l-9.4-7.6-9.5 7.6.1-12.1-11.9-2.7 9.5-7.5-5.3-10.9L332 136zM385.9 58.9l5.2 10.9 11.8-2.7-5.3 10.9 9.5 7.5-11.8 2.7v12.1l-9.4-7.6-9.5 7.6.1-12.1-11.8-2.7 9.5-7.5-5.3-10.9 11.8 2.7zM428.4 108.6l5.2 10.9 11.8-2.7-5.3 10.9 9.5 7.5-11.8 2.6V150l-9.4-7.6-9.5 7.6v-12.2l-11.8-2.6 9.5-7.5-5.3-10.9 11.8 2.7zM398 166.5l4.1 12.7h13.3l-10.8 7.8 4.2 12.7-10.8-7.9-10.8 7.9 4.1-12.7-10.7-7.8h13.3z\"/></g><path fill=\"#00008b\" d=\"M0 0h256.5v171H0z\"/><g fill=\"#FFF\"><path d=\"M256.5 0v30.6l-45.3 25.2h45.3v59.4h-59.2l59.2 32.9V171h-26.7l-73.7-40.9V171h-55.7v-48.7L12.8 171H0v-30.6l45.3-25.2H0V55.8h59.2L0 22.9V0h26.7l73.7 40.9V0h55.7v48.7L243.7 0z\"/><path d=\"M156.1 115.2 256.5 171v-15.8l-72-40zM100.4 55.8 0 0v15.8l72 40z\"/></g><g fill=\"red\"><path d=\"M144.3 0h-32.1v69.5H0v32h112.2V171h32.1v-69.5h112.2v-32H144.3z\"/><path d=\"M156.1 115.2 256.5 171v-15.8l-72-40zM72 115.2l-72 40V171l100.4-55.8zM100.4 55.8 0 0v15.8l72 40zM184.5 55.8l72-40V0L156.1 55.8z\"/></g></svg>","040":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 114h513v114H0z\"/><path fill=\"#D80027\" d=\"M0 0h513v114H0zM0 228h513v114H0z\"/></svg>","056":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#fdda25\" d=\"M0 0h513v342H0z\"/><path d=\"M0 0h171v342H0z\"/><path fill=\"#ef3340\" d=\"M342 0h171v342H342z\"/></svg>","070":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#10338C\" d=\"M0 0h513v342H0z\"/><path fill=\"#F6C500\" d=\"M99.9 0h342v342\"/><g fill=\"#FFF\"><path d=\"M19.9 21.1 40.3 6.2 60.9 21 54 0H26.7z\"/><path d=\"M92.3 25.5 84.4 1.3l-7.8 24.2H51.3l20.5 14.8-7.8 24 20.4-14.8L105 64.3l-7.9-24 20.5-14.9z\"/><path d=\"m136.3 69.2-7.8-24-7.8 24H95.5l20.4 14.9-7.8 24 20.4-14.8 20.6 14.8-7.8-24 20.4-14.9z\"/><path d=\"m179.4 112.3-7.8-24.1-7.8 24.1h-25.3l20.5 14.9-7.8 24 20.4-14.8 20.6 14.8-7.9-24 20.5-15z\"/><path d=\"m222.5 155.3-7.8-24-7.8 24h-25.4l20.6 15-7.8 24 20.4-14.9 20.4 14.9-7.8-24 20.6-15z\"/><path d=\"m265.6 198.4-7.8-24-7.8 24h-25.4l20.6 14.9-7.8 24.1 20.4-14.9 20.4 14.9-7.8-24.2 20.5-14.8z\"/><path d=\"m308.7 241.5-7.9-24-7.8 24h-25.3l20.5 14.8-7.9 24.2 20.6-14.9 20.4 14.8-7.8-24.1 20.5-14.8z\"/><path d=\"m351.7 284.6-7.8-24.2-7.8 24.2h-25.3l20.4 14.8-7.8 24.1 20.5-14.9 20.5 14.9-7.8-24.1 20.4-14.8z\"/><path d=\"m387 303.5-7.9 24.1-25.3.1 19.8 14.3h26.6l19.9-14.4h-25.3z\"/></g></svg>","076":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#009b3a\" d=\"M0 0h513v342H0z\"/><path fill=\"#fedf00\" d=\"m256.5 19.3 204.9 151.4L256.5 322 50.6 170.7z\"/><circle fill=\"#FFF\" cx=\"256.5\" cy=\"171\" r=\"80.4\"/><path fill=\"#002776\" d=\"M215.9 165.7c-13.9 0-27.4 2.1-40.1 6 .6 43.9 36.3 79.3 80.3 79.3 27.2 0 51.3-13.6 65.8-34.3-24.9-31-63.2-51-106-51zM334.9 186c.9-5 1.5-10.1 1.5-15.4 0-44.4-36-80.4-80.4-80.4-33.1 0-61.5 20.1-73.9 48.6 10.9-2.2 22.1-3.4 33.6-3.4 46.8.1 89 19.5 119.2 50.6z\"/></svg>","100":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#00966e\" d=\"M0 0h513v342H0z\"/><path fill=\"#FFF\" d=\"M0 0h513v114H0z\"/><path fill=\"#d62612\" d=\"M0 228h513v114H0z\"/></svg>","112":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#007C30\" d=\"M0 0h513v342H0z\"/><path fill=\"#CE1720\" d=\"M0 230h513V0H0\"/><path fill=\"#FFF\" d=\"M100 230V0H0v342h513-413z\"/><g fill=\"#CE1720\"><path d=\"M28 159.6 8.6 128.2 28 97.4l19.3 30.8zM72.6 159.6l-19.3-31.4 19.3-30.8L92 128.2zM28 241.2 8.6 209.8 28 179l19.3 30.8zM72.6 241.2l-19.3-31.4L72.6 179 92 209.8z\"/></g><g fill=\"none\" stroke=\"#CE1720\" stroke-width=\"7\"><path d=\"m28 73.8-16.1-26L28 22.2l16 25.6zM72.6 73.8l-16-26 16-25.6 16.1 25.6zM28 318l-16.1-26.1L28 266.3l16 25.6zM72.6 318l-16-26.1 16-25.6 16.1 25.6z\"/></g></svg>","144":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFDA44\" d=\"M0 0h513v342H0z\"/><path fill=\"#A2001D\" d=\"M222.6 22.3h267.1v296.8H222.6z\"/><path fill=\"#D80027\" d=\"M22.3 22.3h200.3v296.8H22.3z\"/><path fill=\"#FFDA44\" d=\"M200.3 0h22.3v342h-22.3z\"/><path fill=\"#6DA544\" d=\"M22.3 22.3h89v296.8h-89z\"/><path fill=\"#FF9811\" d=\"M111.3 22.3h89v296.8h-89z\"/><path fill=\"#FFDA44\" d=\"M368.2 156.8c-1.4-2 0-37.9 0-37.9.9-7.4.1-8.4 1-11.4.9-2.9 5.4-11.6 5.4-11.6s-6-2.3-10.3-.6c-4.3 1.7-24.7-7.5-31.2 3.4-4.4 7-23.6 16.2-24.6 14-1-2.2-5.9-5-6.9-2.9s-.7 13.9 0 16c.8 2.6 9.8 2 12.3 3.1 3.7 1.8 12.2 8.2 11.9 10.7-.3 2.5-22.5-6-24.2-4.5-1.4 1.2-1.9 13.2-.4 15 1.8 2.1 23.4 5.6 25 7.5 1.6 1.9-13.1 7.4-12.3 25 .7 14.7 8 17.4 8 17.4s-2.4 3.6-7.8 3.1c-6.2-.6-27.4-17.7-27.4-17.7s-3.5-109 3.6-121.4c4.9-8.5-22.7 10.1-22.7 50.8V151c0 6.6-1.4 22.4 2.6 34 0 0-.4 46.9 1.5 49.6s12.7 2.2 14.8 0 0-30 0-30c7.7.2 18.3 17.5 32.5 16.4 20.6-1.6 28.7-9.9 34.3-5 8.1 7.1 5.5 23.2.4 31.5-2.2 3.5-14.3 4.7-15.7 7.6-1.4 2.9.5 5.4.5 5.4h29.7s1.4-20.5 2.7-26.1c1.3-5.7-.6-10.7 5.9-10.4 23.5 1.1 39.8-15.3 45.5-8 3.2 4.1 5.6 29.9 3.3 33.3-2.2 3.4-13.8 2.8-15.2 6.7-1.4 4 .8 4.4.8 4.4h29.7s-.4-21.2 2.5-27.7 4.9-10.4 9.3-17.2c4.4-6.8 11.3-15.7 11.3-36.2 0-14.2-8.1-22.8-8.1-22.8H417c-14.1.2-47.4 2.3-48.8.3zM232.2 32.3c10.7-10.6 20.2-2.7 22.2 2.1 1.9 4.8 2.1 8.2 2.8 13.6.9 6.9 4.9 14 4.9 14s-7.1-3.8-14.7-4.2c-4.7-.3-9-.6-13.6-2.5-5.7-2.3-11.7-12.9-1.6-23zM480.6 32.2c10.7 10.6 2.8 20.2-2 22.2s-8.2 2.1-13.6 2.8c-6.9.9-14 5-14 5s3.7-7.1 4.2-14.7c.3-4.7.6-9.1 2.4-13.6 2.2-5.7 12.8-11.8 23-1.7zM480.7 309.1c-10.7 10.6-20.2 2.6-22.2-2.2-1.9-4.8-2.1-8.2-2.7-13.6-.8-6.9-4.9-14.1-4.9-14.1s7 3.8 14.7 4.3c4.7.3 9 .6 13.6 2.5 5.7 2.4 11.7 13.1 1.5 23.1zM232.5 309c-10.6-10.7-2.7-20.2 2.1-22.2 4.8-1.9 8.2-2.1 13.6-2.8 6.9-.9 14-4.9 14-4.9s-3.8 7.1-4.2 14.7c-.3 4.7-.6 9-2.5 13.6-2.3 5.7-12.9 11.8-23 1.6z\"/><path fill=\"none\" stroke=\"#FFDA44\" stroke-width=\"6\" stroke-miterlimit=\"10\" d=\"M446.9 162.4s7.5-2.6 8.4-16.1c.6-8.6-19.8-16-39-11.5-19.7 4.6-34-3.1-34-14.6 0-22.9 29.7-16.2 38.9-11.3 9.1 4.9 29.7 23.5 35.1 9.4\"/></svg>","152":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#D80027\" d=\"M0 0h513v342H0z\"/><path fill=\"#FFF\" d=\"M196 0h317v171H196z\"/><path fill=\"#0037A1\" d=\"M0 0h196v171H0z\"/><path fill=\"#FFF\" d=\"M98 24.5 113.1 71H162l-39.6 28.7 15.2 46.5L98 117.5l-39.6 28.7 15.2-46.5L34 71h48.9z\"/></svg>","158":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 85.333 512 341.333\"><path fill=\"#D80027\" d=\"M0 85.337h512v341.326H0z\"/><path fill=\"#0052B4\" d=\"M0 85.337h256V256H0z\"/><path fill=\"#FFF\" d=\"M186.435 170.669 162.558 181.9l12.714 23.125-25.927-4.961-3.286 26.192L128 206.993l-18.06 19.263-3.285-26.192-25.927 4.96 12.714-23.125-23.877-11.23 23.877-11.231-12.714-23.125 25.927 4.96 3.286-26.192L128 134.344l18.06-19.263 3.285 26.192 25.928-4.96-12.715 23.125z\"/><circle fill=\"#0052B4\" cx=\"128\" cy=\"170.674\" r=\"29.006\"/><path fill=\"#FFF\" d=\"M128 190.06c-10.692 0-19.391-8.7-19.391-19.391 0-10.692 8.7-19.391 19.391-19.391 10.692 0 19.391 8.7 19.391 19.391 0 10.691-8.699 19.391-19.391 19.391z\"/></svg>","170":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFDA44\" d=\"M0 0h513v342H0z\"/><path fill=\"#D80027\" d=\"M0 256.5h513V342H0z\"/><path fill=\"#0052B4\" d=\"M0 171h513v85.5H0z\"/></svg>","188":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#D80027\" d=\"M0 114h513v114H0z\"/><path fill=\"#0052B4\" d=\"M0 285h513v57H0zM0 0h513v57H0z\"/></svg>","192":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FF9811\" d=\"M0-40.8v422.9-211.4z\"/><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><g fill=\"#0052B4\"><path d=\"M0 0h513v68.3H0zM0 136.5h513v68.3H0zM0 273.1h513v68.3H0z\"/></g><path fill=\"#D80027\" d=\"M256 170.7 0 342V0z\"/><path fill=\"#FFF\" d=\"m86.5 111.4 12.7 39.2h41.3l-33.4 24.2 12.8 39.3-33.4-24.2-33.4 24.2 12.8-39.3-33.4-24.2h41.2z\"/></svg>","196":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#DB7D00\" d=\"M141.7 154.7s.2 67.1 74.7 65.3l4.5 13.9h8.9s-7.4-41.1 60.1-41.5c0 0 0-27.6 27.6-27.6H359s-66-51.8 58.9-118l1.8-13.1s-129.9 71-198.9 57.2c0 0 10.7 42.5-10.8 42.5-10.8 0-9.7-8.1-32.3-8.1-18.7 0-17.3 19.7-26.3 19.5-8.9-.2-18.8-12.3-19.6-10.2-.7 2.1 9.9 20.1 9.9 20.1z\"/><g fill=\"#006651\"><path d=\"M237.2 308.1c6.9-5 13-6.6 22.4-8.3s19.4-4.4 24.6-5.8-17.7 6.6-23.5 8.3c-5.8 1.6-23.5 5.8-23.5 5.8zM275.1 293.4c-1.9-11.9 2.8-24.3 13.5-29.3 2.5 8.6-5.2 23.2-13.5 29.3zM293.3 287.2c-5.8-9.8 4-22.6 11.1-28.8 3.3 6-2.5 23.7-11.1 28.8zM310.2 279.6c-6.2-8.4 1.1-23.2 8.8-29 3.1 8.2.1 23.2-8.8 29zM327.1 269c-5.6-8-1.7-20.4 6.3-28.4 5.8 6.6.9 21-6.3 28.4zM340.6 258.3c-4.7-7.5 1.1-25.4 8.6-30.4 3.3 6.6.8 25.4-8.6 30.4zM351.4 255.5c-1.4-10.8 17.4-22.7 25.2-22.4-.9 8.9-8.9 18.6-25.2 22.4zM340.9 267.7c8.8-9.1 26-9.1 32.1-7.2-1.7 5.3-21.9 16.9-32.1 7.2z\"/><path d=\"M328.7 276.8c12.4-3.3 20.5-6.1 27.9 1.7-5.2 6.6-25.4 4.7-27.9-1.7zM311 284.8c11.9-6.4 26.3 3 28.5 8.6-13.3 5.5-28.7-7.2-28.5-8.6zM294.7 294c10.8-4.1 23.2 1.4 28.2 7.5-5.8 2.7-21 5.7-28.2-7.5zM279.8 298.7c12.4-1.4 24.4 8 27 13.4-15.9 1.5-22-3.2-27-13.4zM275.8 308.1c-6.9-5-13-6.6-22.4-8.3-9.4-1.7-19.4-4.4-24.6-5.8-5.3-1.4 17.7 6.6 23.5 8.3 5.8 1.6 23.5 5.8 23.5 5.8zM237.9 293.4c1.9-11.9-2.8-24.3-13.5-29.3-2.5 8.6 5.2 23.2 13.5 29.3zM219.7 287.2c5.8-9.8-4-22.6-11.1-28.8-3.3 6 2.5 23.7 11.1 28.8zM202.8 279.6c6.2-8.4-1.1-23.2-8.8-29-3.1 8.2-.1 23.2 8.8 29zM185.9 269c5.6-8 1.7-20.4-6.3-28.4-5.8 6.6-.9 21 6.3 28.4zM172.4 258.3c4.7-7.5-1.1-25.4-8.6-30.4-3.3 6.6-.8 25.4 8.6 30.4zM161.6 255.5c1.4-10.8-17.4-22.7-25.2-22.4.9 8.9 8.9 18.6 25.2 22.4zM172.1 267.7c-8.8-9.1-26-9.1-32.1-7.2 1.7 5.3 21.9 16.9 32.1 7.2z\"/><path d=\"M184.3 276.8c-12.4-3.3-20.5-6.1-27.9 1.7 5.2 6.6 25.4 4.7 27.9-1.7zM202 284.8c-11.9-6.4-26.3 3-28.5 8.6 13.3 5.5 28.7-7.2 28.5-8.6zM218.3 294c-10.8-4.1-23.2 1.4-28.2 7.5 5.8 2.7 21 5.7 28.2-7.5zM233.2 298.7c-12.4-1.4-24.4 8-27 13.4 15.9 1.5 22-3.2 27-13.4z\"/></g></svg>","203":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#11457e\" d=\"M0 0h513v342H0z\"/><path fill=\"#d7141a\" d=\"M513 171v171H0l256.5-171z\"/><path fill=\"#FFF\" d=\"M513 0v171H256.5L0 0z\"/></svg>","208":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#c60c30\" d=\"M0 0h513v342H0z\"/><path fill=\"#FFF\" d=\"M190 0h-60v140H0v60h130v142h60V200h323v-60H190z\"/></svg>","218":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFDA44\" d=\"M0 0h513v342H0z\"/><path fill=\"#0052B4\" d=\"M0 170.7h513V256H0z\"/><path fill=\"#D80027\" d=\"M0 256h513v85.3H0z\"/><circle fill=\"#FFDA44\" cx=\"256\" cy=\"171\" r=\"60\"/><path fill=\"#4C1F00\" d=\"M369.2 79.9s-27.2-13.8-33.9-16c-6.7-2.2-49.1-13.2-49.1-7 0 10.3-13.5 12-15.5 12s-2-5.3-14.8-5.3-13.7 4.8-15.8 4.8c-2.2 0-14.5-1-14.5-11.5 0-5.2-42.9 4-49.1 7-6.1 3.1-33.9 16-33.9 16s45.8 2.7 53.9 6.2 43.8 16.5 43.8 16.5l-2.8 13.3h37.8l-3.8-13.3s35.1-12.7 43.8-16.5 53.9-6.2 53.9-6.2z\"/><path fill=\"#57BA17\" d=\"M217.7 171.7c0 21.1 17.2 38.3 38.3 38.3 21.1 0 38.3-17.2 38.3-38.3v-11.5h-76.5v11.5z\"/><path fill=\"#338AF3\" d=\"M256 110.5c-21.1 0-38.3 17.2-38.3 38.3v11.5h76.5v-11.5c.1-21.1-17.1-38.3-38.2-38.3z\"/></svg>","233":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#111\" d=\"M0 0h513v342H0z\"/><path fill=\"#368FD8\" d=\"M0 0h513v114H0z\"/><path fill=\"#FFF\" d=\"M0 228h513v114H0z\"/></svg>","250":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#00318A\" d=\"M0 0h171v342H0z\"/><path fill=\"#D80027\" d=\"M342 0h171v342H342z\"/></svg>","276":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#D80027\" d=\"M0 0h513v342H0z\"/><path d=\"M0 0h513v114H0z\"/><path fill=\"#FFDA44\" d=\"M0 228h513v114H0z\"/></svg>","300":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><g fill=\"#0d5eaf\"><path d=\"M0 0h513v38H0zM0 76h513v38H0zM0 152h513v38H0zM0 228h513v38H0zM0 304h513v38H0z\"/><path d=\"M0 0h190v190H0z\"/></g><g fill=\"#FFF\"><path d=\"M0 76h190v38H0z\"/><path d=\"M76 0h38v190H76z\"/></g></svg>","348":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#D80027\" d=\"M0 0h513v114H0z\"/><path fill=\"#6DA544\" d=\"M0 228h513v114H0z\"/></svg>","356":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#ff6820\" d=\"M0 0h513v114H0V0z\"/><path fill=\"#FFF\" d=\"M0 114h513v114H0V114z\"/><path fill=\"#046a38\" d=\"M0 228h513v114H0V228z\"/><path fill=\"none\" stroke=\"#07038d\" stroke-width=\"4\" d=\"M256.5 136.8c18.9 0 34.2 15.3 34.2 34.2s-15.3 34.2-34.2 34.2-34.2-15.3-34.2-34.2 15.3-34.2 34.2-34.2z\"/><g stroke=\"#07038d\" stroke-width=\"2\"><path d=\"m265.3 138.2-17.6 65.7m17.6-65.7-17.6 65.7M273.5 141.6l-34 58.9M280.5 147l-48 48M285.9 154 227 188M289.3 162.2l-65.7 17.6M290.5 171h-68M289.3 179.8l-65.7-17.6M285.9 188 227 154M280.5 195l-48-48M273.5 200.4l-34-58.9M265.3 203.8l-17.6-65.7M256.5 205v-68M247.7 203.8l17.6-65.7M239.5 200.4l34-58.9M232.5 195l48.1-48.1M227.1 188l58.9-34M223.7 179.8l65.7-17.6M222.5 171h68M223.7 162.2l65.7 17.6M227.1 154l58.9 34M232.5 147l48.1 48.1M239.5 141.6l34 58.9M247.7 138.2l17.6 65.7\"/></g></svg>","364":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h512v342H0z\"/><path fill=\"#6DA544\" d=\"M0 0h513v114H0z\"/><g fill=\"#D80027\"><path d=\"M0 227.9h513v114H0zM278.8 134.8c.1 2 8.7 26.2 4.4 39.4-6.6 20.3-15.8 21.8-19.8 24.5V134l-6.9-4.2-6.9 4.2v64.7c-4-2.7-12.4-2.4-19.8-24.5-4.3-12.7 5.7-37.3 5.8-39.2 0 0-9.5 8.1-15.8 24-5.9 14.8 1.9 49.6 29.5 54.8 2.3.4 4.7 5.6 7.2 5.6 2.1 0 4.1-5.2 6-5.5 28.4-4.6 35-41.7 29.9-55.6-5.4-14.6-13.6-23.5-13.6-23.5z\"/></g><g fill=\"#FFF\" opacity=\".5\"><path d=\"M44.6 98.9h22.3v24.4H44.6zM0 98.9h22.3v24.4H0zM89.2 98.9h22.3v24.4H89.2zM133.8 98.9h22.3v24.4h-22.3zM178.4 98.9h22.3v24.4h-22.3zM223 98.9h22.3v24.4H223zM267.7 98.9H290v24.4h-22.3zM312.3 98.9h22.3v24.4h-22.3zM356.9 98.9h22.3v24.4h-22.3zM401.5 98.9h22.3v24.4h-22.3zM446.1 98.9h22.3v24.4h-22.3zM490.7 98.9H513v24.4h-22.3zM44.6 216.9h22.3v25.5H44.6zM0 216.9h22.3v25.5H0zM89.2 216.9h22.3v25.5H89.2zM133.8 216.9h22.3v25.5h-22.3zM178.4 216.9h22.3v25.5h-22.3zM223 216.9h22.3v25.5H223zM267.7 216.9H290v25.5h-22.3zM312.3 216.9h22.3v25.5h-22.3zM356.9 216.9h22.3v25.5h-22.3zM401.5 216.9h22.3v25.5h-22.3zM446.1 216.9h22.3v25.5h-22.3zM490.7 216.9H513v25.5h-22.3z\"/></g></svg>","372":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#6DA544\" d=\"M0 0h171v342H0z\"/><path fill=\"#FF9811\" d=\"M342 0h171v342H342z\"/></svg>","376":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><g fill=\"#2E52B2\"><path d=\"M340.6 122.4h-56.1l-28-48.6-28 48.6h-56.1l28 48.6-28 48.6h56.1l28 48.6 28-48.6h56.1l-28-48.6 28-48.6zM293.2 171 276 204.2h-38.9L219.8 171l17.2-33.2h38.9l17.3 33.2zm-36.7-71.8 11.9 23.3h-23.9l12-23.3zm-58.3 38.6h23.9l-10.8 21-13.1-21zm0 66.4 13-22.1 11.9 22.1h-24.9zm58.3 37.5-11.9-22.1h23.9l-12 22.1zm59.4-37.5h-25l11.9-22.1 13.1 22.1zm-26.1-66.4h26.1l-13 22.1-13.1-22.1zM0 21.3h512V64H0zM0 277.3h512V320H0z\"/></g></svg>","398":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#36B6CC\" d=\"M0 0h513v342H0V0z\"/><circle fill=\"#FFD400\" cx=\"256.5\" cy=\"170.9\" r=\"68.4\"/><path fill=\"#FFD400\" d=\"m256.5 251.5-27.9 41.7-7.1-49.7-43.2 25.5 15.2-47.8-50 4.2 34.4-36.5-46.9-18 46.8-18-34.4-36.5 50 4.2-15.2-47.8 43.2 25.4 7.1-49.7 27.9 41.7 27.9-41.7 7.1 49.7 43.2-25.4-15.2 47.8 50-4.2-34.3 36.6 46.8 17.9-46.8 18 34.4 36.5-50-4.2 15.2 47.8-43.2-25.4-7.1 49.7c0-.1-27.9-41.8-27.9-41.8zm0-.8c44.1 0 79.9-35.8 79.9-79.9S300.6 91 256.5 91s-79.9 35.8-79.9 79.9 35.8 79.8 79.9 79.8zM22.8 28.3c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H28.5c-3.1 0-5.7-2.5-5.7-5.6V28.3zm0 45.7c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H28.5c-3.1 0-5.7-2.5-5.7-5.6V74zm0 45.6c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H28.5c-3.1 0-5.7-2.5-5.7-5.6v-11.4zm0 45.6c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H28.5c-3.1 0-5.7-2.5-5.7-5.6v-11.4zm0 45.7c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H28.5c-3.1 0-5.7-2.5-5.7-5.6v-11.4zm0 45.6c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H28.5c-3.1 0-5.7-2.5-5.7-5.6v-11.4zm0 45.6c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H28.5c-3.1 0-5.7-2.5-5.7-5.6v-11.4zm22.8-22.8c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H51.3c-3.1 0-5.7-2.5-5.7-5.6v-11.4zm0-45.6c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7V245c.1 3.1-2.4 5.7-5.6 5.7H51.3c-3.1 0-5.7-2.5-5.7-5.6v-11.4zm0-45.7c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H51.3c-3.1 0-5.7-2.5-5.7-5.6V188zm0-45.6c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H51.3c-3.1 0-5.7-2.5-5.7-5.6v-11.4zm0-45.6c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H51.3c-3.1 0-5.7-2.5-5.7-5.6V96.8zm0-45.6c0-3.2 2.4-5.7 5.7-5.7h11.3c3.2 0 5.7 2.4 5.7 5.7v11.3c.1 3.1-2.4 5.7-5.6 5.7H51.3c-3.1 0-5.7-2.5-5.7-5.6V51.2z\"/></svg>","414":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#6DA544\" d=\"M0 0h513v114H0z\"/><path fill=\"#D80027\" d=\"M0 228h513v114H0z\"/><path d=\"M167 227.6 0 341.3V0l167 113.8z\"/></svg>","417":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><g fill=\"#D80027\"><path d=\"M0 0h513v342H0z\"/><circle cx=\"256\" cy=\"171\" r=\"171\"/></g><path fill=\"#FFDA44\" d=\"M382.4 170.7 330.8 195l27.5 50-56.1-10.7-7.1 56.6-39.1-41.7-39.1 41.7-7.1-56.6-56.1 10.7 27.5-50-51.6-24.3 51.6-24.3-27.5-50.1 56.1 10.8 7.1-56.7L256 92.1l39.1-41.7 7.1 56.7 56.1-10.8-27.5 50.1z\"/><circle fill=\"#D80027\" cx=\"257.4\" cy=\"170.7\" r=\"71.6\"/><g fill=\"#FFDA44\"><path d=\"M214.2 170.7c-2.1 0-4.1.1-6.2.3.1 12 4.4 22.9 11.6 31.5 3.8-10.3 9.5-19.6 16.7-27.7-6.9-2.7-14.3-4.1-22.1-4.1zM240.8 217.2c5.2 1.9 10.8 2.9 16.6 2.9 5.8 0 11.4-1 16.6-2.9-2.8-11.1-8.7-21-16.6-28.8-7.9 7.8-13.8 17.7-16.6 28.8zM300.2 146c-8.5-14.8-24.5-24.7-42.8-24.7-18.3 0-34.2 9.9-42.8 24.7 15.6.1 30.2 4.3 42.8 11.6 12.6-7.3 27.2-11.6 42.8-11.6zM278.5 174.8c7.2 8 12.9 17.4 16.7 27.7 7.2-8.5 11.5-19.5 11.6-31.5-2-.2-4.1-.3-6.2-.3-7.7 0-15.2 1.4-22.1 4.1z\"/></g></svg>","428":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><g fill=\"#A2001D\"><path class=\"st1\" d=\"M0 0h513v127.6H0zM0 214.4h513V342H0z\"/></g></svg>","434":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path d=\"M0 0h513v342H0z\"/><path fill=\"#D80027\" d=\"M0 0h513v114H0z\"/><path fill=\"#496E2D\" d=\"M0 228h513v114H0z\"/><g fill=\"#FFF\"><path d=\"m281.4 150.7 9 12.3 14.5-4.7-9 12.4 9 12.3-14.5-4.7-9 12.3v-15.2l-14.5-4.7 14.5-4.7z\"/><path d=\"M257 201.5c-17 0-30.9-13.8-30.9-30.9s13.8-30.9 30.9-30.9c5.3 0 10.3 1.3 14.7 3.7-6.9-6.7-16.2-10.8-26.6-10.8-21 0-38 17-38 38s17 38 38 38c10.3 0 19.7-4.1 26.6-10.8-4.4 2.4-9.4 3.7-14.7 3.7z\"/></g></svg>","440":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#6DA544\" d=\"M0 0h513v342H0z\"/><path fill=\"#FFDA44\" d=\"M0 0h513v114H0z\"/><path fill=\"#D80027\" d=\"M0 228h513v114H0z\"/></svg>","458":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><g fill=\"#c00\"><path d=\"M0 0h513v24.4H0zM0 48.9h513v24.4H0zM0 97.7h513v24.4H0zM0 146.6h513V171H0zM0 195.4h513v24.4H0zM0 244.3h513v24.4H0zM0 293.1h513v24.4H0z\"/></g><path fill=\"#006\" d=\"M0 0h256.5v195.4H0z\"/><path d=\"M153.3 42.1C122.6 30.7 88.5 46.3 77.1 77s4.2 64.8 34.9 76.2c13.3 5 28 5 41.4 0-30.7 24.5-75.4 19.6-100-11.1s-19.6-75.4 11.1-100c26-20.7 62.9-20.7 88.8 0zm26.7 75-20.6 23.3 5.4-30.6-31-1.6 27.3-14.9L143 68l28.6 12 8.4-29.9 8.4 29.9L217 68l-18 25.4 27.3 14.9-31 1.6 5.4 30.6-20.7-23.4z\" fill=\"#fc0\"/></svg>","470":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#cf142b\" d=\"M256 0h256.5v342H256z\"/><path stroke=\"#cf142b\" stroke-width=\"10\" d=\"M101.2 68.2V33H66v35.2H30.8v35.2H66v35.2h35.2v-35.2h35.2V68.2z\"/><path fill=\"#fff\" stroke=\"#acacac\" stroke-width=\"5\" d=\"M101.2 68.2V33H66v35.2H30.8v35.2H66v35.2h35.2v-35.2h35.2V68.2z\"/><circle cx=\"85\" cy=\"85\" r=\"26\" fill=\"none\" stroke=\"#acacac\" stroke-width=\"5\"/><circle cx=\"85\" cy=\"85\" r=\"18\" fill=\"#dedede\" stroke=\"#acacac\" stroke-width=\"5\"/></svg>","484":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#dc2339\" d=\"M342 0H0v341.3h513V0z\"/><path fill=\"#11865d\" d=\"M0 0h171v342H0z\"/><path fill=\"#FFF\" d=\"M171 0h171v342H171z\"/><path fill=\"#8C9157\" d=\"M195.8 171.2c0 21.6 11.5 41.7 30.3 52.5 5.8 3.4 13.2 1.4 16.6-4.4 3.4-5.8 1.4-13.2-4.4-16.6-11.3-6.5-18.2-18.5-18.2-31.5 0-6.7-5.4-12.1-12.1-12.1-6.7 0-12.2 5.4-12.2 12.1zm93.4 51.1c17.5-11.1 28-30.4 28-51.1 0-6.7-5.4-12.1-12.1-12.1s-12.1 5.4-12.1 12.1c0 12.4-6.3 24-16.8 30.7-5.7 3.5-7.5 10.9-4.1 16.7s10.9 7.5 16.7 4.1c0-.2.2-.3.4-.4z\"/><ellipse fill=\"#C59262\" cx=\"256.5\" cy=\"159.1\" rx=\"24.3\" ry=\"36.4\"/></svg>","498":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFDA44\" d=\"M0 0h513v342H0z\"/><path fill=\"#D80027\" d=\"M342 0h171v342H342z\"/><path fill=\"#0052B4\" d=\"M0 0h171v342H0z\"/><path fill=\"#AF7F59\" stroke=\"#231F20\" stroke-width=\"3\" stroke-miterlimit=\"10\" d=\"m240.4 105.7 9.7 11.6-7.5 17.4-26.1-24.3-12.7 13.2v106.1l24.6-36 20.6 12.4-18 27.8 25.2 15.8 26.5-15.8-19.7-27.8 22.3-12.4 23.9 33.8v-106l-12.4-12-26.8 24.7-6.5-16.5 3.5-12.3-11.7-7.5z\"/></svg>","499":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#ffc000\" d=\"M0 0h513v342H0z\"/><path fill=\"#e30000\" d=\"M20 20h473v302H20z\"/><path fill=\"#ffc000\" d=\"M248.5 112.9c4.4 4.4 11.6 4.4 16 0l-4.7 4.7 22.7-22.7c4.9-4.5 12.1-5.6 18.2-2.8l2.1 1c5.7 2.9 6.7 8.7 2.3 13.1l4.7-4.7-22.8 22.8c-4.5 4.9-5.6 12.1-2.8 18.2l1 2.1c2.9 5.7 5.1 15.4 5.1 21.6v-11.3c0 6.2 4.4 9.1 10.2 6.2l2.1-1c5.7-2.9 6.7-8.7 2.3-13.1l4.7 4.7c-4.4-4.4-4.4-11.6 0-16l-4.7 4.7c5.2-5.5 9.6-11.6 13.1-18.2l1-2.1c2.9-5.7 6.3-15.1 7.9-21.2l5.8-23.3c1.5-6 5.9-6.8 9.6-1.8l20.2 26.9c3.8 5.1 6.9 14 6.9 20.6v22.4c0 6.3-2.2 15.8-5.1 21.7l-1 2.1c-3.5 6.6-7.9 12.7-13.1 18.2l-6.8 6.8c-5.4 5.2-11.5 9.6-18.2 13.1l-2.1 1c-5.7 2.9-15.5 5.1-21.6 5.1-6.2 0-6.9 2.2-1.1 5.1l2.1 1c5.7 2.9 13.8 8.7 18.2 13.1l-4.7-4.7c4.4 4.4 11.6 4.4 16 0l-4.7 4.7c4.4-4.4 11.6-4.4 16 0L339 226c4.6 4.9 5.7 12.1 2.9 18.2l-1 2.1c-2.9 5.7-10.4 10.2-16.4 10.2-7.5-.3-14.8-2-21.6-5.1l-2.1-1c-6.5-3.6-11.8-8.9-15.4-15.4l-1-2.1c-2.9-5.7-8.7-6.7-13.1-2.3l4.7-4.7c-4.4 4.7-5.2 11.8-1.8 17.3l10.3 15.4c3.4 5.1 2 12.1-3.1 15.5L266 284.4c-5.7 3.4-12.8 3.4-18.6 0L232 274.1c-5.1-3.4-6.5-10.3-3.1-15.5l10.3-15.4c3.4-5.5 2.6-12.6-1.8-17.3l4.7 4.7c-4.4-4.4-10.2-3.6-13.1 2.3l-1 2.1c-2.9 5.7-9.5 12.4-15.4 15.4l-2.1 1c-5.7 2.9-15.5 5.1-21.6 5.1-6.9-.3-13.1-4.2-16.4-10.2l-1-2.1c-2.8-6.1-1.6-13.3 2.9-18.2l-4.7 4.7c4.4-4.4 11.6-4.4 16 0L181 226c4.4 4.4 11.6 4.4 16 0l-4.7 4.7c5.5-5.2 11.6-9.6 18.2-13.1l2.1-1c5.7-2.9 5-5.1-1.1-5.1-7.5-.3-14.8-2-21.6-5.1l-2.1-1c-6.6-3.5-12.7-7.9-18.2-13.1l-6.8-6.8c-5.2-5.4-9.6-11.5-13.1-18.2l-1-2.1c-3.1-6.8-4.9-14.2-5.1-21.7V121c0-6.3 3.1-15.6 6.9-20.6l20.2-26.9c3.8-5.1 8.1-4.3 9.6 1.8l5.8 23.3c2 7.3 4.6 14.4 7.9 21.2l1 2.1c2.9 5.7 8.7 13.8 13.1 18.2l-4.7-4.7c4.4 4.4 4.4 11.6 0 16l4.7-4.7c-4.4 4.4-3.6 10.2 2.3 13.1l2.1 1c5.7 2.9 10.2 0 10.2-6.2v11.3c0-6.2 2.2-15.7 5.1-21.6l1-2.1c2.8-6.1 1.7-13.2-2.8-18.2l-22.7-22.7 4.7 4.7c-4.4-4.4-3.6-10.2 2.3-13.1l2.1-1c6.1-2.8 13.2-1.7 18.2 2.8l22.7 22.7-4.8-4.5zm-18-40.7c-4.4-4.4-3.2-9.5 2.8-11.5l12.4-4.2c3-1 6.9-7.5 10.8-7.5 3.9 0 7.8 6.5 10.8 7.5l12.4 4.2c6 2 7.2 7.1 2.8 11.5l-6.8 6.8c-5.3 4.7-12.1 7.5-19.2 7.9-6.2 0-14.8-3.5-19.2-7.9l-6.8-6.8z\"/><path fill=\"#0371ba\" d=\"M275 201.3h-37c-4.9 0-8.8-3.9-8.8-8.8v-34.2c0-4.9 3.9-8.8 8.8-8.8h37c4.9 0 8.8 3.9 8.8 8.8v34.2c0 4.8-3.9 8.8-8.8 8.8z\"/><path fill=\"#39B54A\" d=\"m230.8 212.8 24.4 17.9c.8.6 1.8.6 2.6 0l24.4-17.9c2.1-1.6 1.2-5.4-1.3-5.4h-48.8c-2.5 0-3.4 3.9-1.3 5.4z\"/><path fill=\"#ffc000\" d=\"M262.8 186.5h-12.5c-3.3 0-5.9-2.6-5.9-5.9V170c0-3.3 2.6-5.9 5.9-5.9h12.5c3.3 0 5.9 2.6 5.9 5.9v10.6c-.1 3.3-2.7 5.9-5.9 5.9z\"/></svg>","504":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#d12a46\" d=\"M0 .3V342h513V.3z\"/><path fill=\"#316525\" d=\"M359.8 148.9h-73.3l-22.7-69.7-22.7 69.7h-73.3l59.3 43.1-22.7 69.7 59.3-43.1 59.3 43.1-22.5-69.7 59.3-43.1zm-116.1 37.7 7.7-23.6h24.8l7.7 23.6-20.1 14.6-20.1-14.6zm27.9-37.7H256l7.8-24 7.8 24zm24.3 29-4.8-14.9h25.3l-20.5 14.9zM236.6 163l-4.8 14.9-20.5-14.9h25.3zm-5.3 61.8 7.8-24 12.6 9.2-20.4 14.8zm44.5-14.9 12.6-9.2 7.8 24-20.4-14.8z\"/></svg>","528":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 114h513v114H0z\"/><path fill=\"#cd1f2a\" d=\"M0 0h513v114H0z\"/><path fill=\"#1d4185\" d=\"M0 228h513v114H0z\"/></svg>","554":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#012169\" d=\"M0 0h513v342H0z\"/><g fill=\"#D80027\" stroke=\"#FFF\" stroke-width=\"2\" stroke-miterlimit=\"10\"><path d=\"m448.9 107.7 4.2 13.1h13.8l-11.1 8.1L460 142l-11.1-8.1-11.1 8.1 4.2-13.1-11.1-8.1h13.7zM384.7 253.6l5.1 15.6h16.4l-13.2 9.7 5 15.6-13.3-9.7-13.2 9.7 5-15.6-13.3-9.7h16.5zM384.8 43.4l4.7 14.6h15.3l-12.4 8.9 4.7 14.6-12.3-9-12.4 9 4.7-14.6-12.3-8.9H380zM320.6 129.4l4.7 14.5h15.3l-12.3 9 4.7 14.5-12.4-8.9-12.3 8.9 4.7-14.5-12.4-9h15.3z\"/></g><path fill=\"#012169\" d=\"M0 0h256.5v171H0z\"/><g fill=\"#FFF\"><path d=\"M256.5 0v30.6l-45.3 25.2h45.3v59.4h-59.2l59.2 32.9V171h-26.7l-73.7-40.9V171h-55.7v-48.7L12.8 171H0v-30.6l45.3-25.2H0V55.8h59.2L0 22.9V0h26.7l73.7 40.9V0h55.7v48.7L243.7 0z\"/><path d=\"M156.1 115.2 256.5 171v-15.8l-72-40zM100.4 55.8 0 0v15.8l72 40z\"/></g><g fill=\"#D80027\"><path d=\"M144.3 0h-32.1v69.5H0v32h112.2V171h32.1v-69.5h112.2v-32H144.3z\"/><path d=\"M156.1 115.2 256.5 171v-15.8l-72-40zM72 115.2l-72 40V171l100.4-55.8zM100.4 55.8 0 0v15.8l72 40zM184.5 55.8l72-40V0L156.1 55.8z\"/></g></svg>","578":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#ba0c2f\" d=\"M0 0h513v342H0z\"/><path fill=\"#FFF\" d=\"M513 211H202.6v131h-79.9V211H0v-80h122.7V0h79.9v131H513v61.4z\"/><path fill=\"#00205b\" d=\"M513 149.6v42.8H184V342h-42.7V192.4H0v-42.8h141.3V0H184v149.6z\"/></svg>","586":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 600\"><path fill=\"#FFF\" d=\"M0 0h900v600H0z\"/><path fill=\"#01411C\" d=\"M225 0h675v600H225z\"/><path fill=\"#FFF\" d=\"M562.5 120c99.4 0 180 80.6 180 180s-80.6 180-180 180-180-80.6-180-180 80.6-180 180-180z\"/><path fill=\"#01411C\" d=\"M498.9 135.8c68.1-60.5 172.4-54.4 232.9 13.7s54.4 172.4-13.7 232.9-172.4 54.4-232.9-13.7-54.4-172.4 13.7-232.9z\"/><path fill=\"#FFF\" d=\"m628.1 165.3 75.8 85.3-111.5-24.4L697 180.4l-57.7 98.5-11.2-113.6z\"/></svg>","604":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><g fill=\"#D80027\"><path d=\"M0 0h171v342H0zM342 0h171v342H342z\"/></g><path fill=\"#00A854\" d=\"M224.3 119c4.3 7.6-17.1 71.9-6.5 87.8s21.9 22.4 38.2 22.4c16.3 0 30.7-6.8 39.6-24.7s-14.2-76.3-6.8-85.4c7.4-9.1 29.3 8.5 35.5 35.2 6.2 26.7-8.4 60.2-20.7 70-12.3 9.7-20.3 9.7-47.6 9.7s-32.4-1.4-45-10.7c-12.5-9.4-28.9-35.8-22.7-67.3 6.2-31.7 31.7-44.6 36-37z\"/><path fill=\"#D91023\" stroke=\"#E7CA00\" stroke-width=\"2\" d=\"M272.6 218.9H240c-7.5 0-13.6-6.1-13.6-13.6v-45c0-7.5 6.1-13.6 13.6-13.6h32.6c7.5 0 13.6 6.1 13.6 13.6v45c.1 7.5-6 13.6-13.6 13.6z\"/><ellipse fill=\"#E7CA00\" cx=\"256.4\" cy=\"200.9\" rx=\"25\" ry=\"13.2\"/><path fill=\"#FFF\" d=\"M256.4 147.6v35.1h28.9c0-38.3 3.9-35.1-28.9-35.1z\"/><path fill=\"#007EA8\" d=\"M256.4 147.6v35.1h-28.9c0-37.9-3.7-35.1 28.9-35.1z\"/><path fill=\"#947245\" d=\"M270.1 158.1h1.6v21.5h-1.6z\"/><circle fill=\"#D18219\" stroke=\"#FFF\" cx=\"241.8\" cy=\"165.2\" r=\"8.1\"/><ellipse fill=\"none\" stroke=\"#00A854\" stroke-width=\"6\" cx=\"256.4\" cy=\"122.2\" rx=\"20.5\" ry=\"16.5\"/><ellipse fill=\"none\" stroke=\"#E7CA00\" stroke-width=\"3\" cx=\"256.4\" cy=\"122.2\" rx=\"20.5\" ry=\"16.5\"/><circle fill=\"#E7CA00\" cx=\"270.9\" cy=\"163.1\" r=\"8.9\"/></svg>","616":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#dc143c\" d=\"M0 171h513v171H0z\"/></svg>","634":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#8a1538\" d=\"M0 0h513v342H0z\"/><path fill=\"#FFF\" d=\"M0 0v342h150.3l37.7-19.6-37.7-18.9 37.7-19-37.7-18.9 37.7-19-37.7-19 37.7-18.9-37.7-19 37.7-19-37.7-18.9 37.7-19-37.7-18.9 37.7-19-37.7-19L188 57l-37.7-19L188 19.1 150.3 0z\"/></svg>","642":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#002b7f\" d=\"M0 0h171v342H0z\"/><path fill=\"#fcd116\" d=\"M171 0h171v342H171z\"/><path fill=\"#ce1126\" d=\"M342 0h171v342H342z\"/></svg>","643":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v114H0z\"/><path fill=\"#0039a6\" d=\"M0 114h513v114H0z\"/><path fill=\"#d52b1e\" d=\"M0 228h513v114H0z\"/></svg>","682":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path d=\"M0 0h513v342H0z\" fill=\"#fff\"/><g fill=\"#00512e\"><path d=\"M0 0v342h513V0zm218 76q1 2-2 5-3 2-1 4 3 4 0 6-2 1-5-1-6-6 0-14 6-4 8 0m-102 2 1 6q0 4-2 4-5 1-5-6l2-4zm39 1 1 2q-1 4-5 4-5 0-6-4c0-4 7-6 10-2m47 2q3 4 2 9c-1 2-22 19-24 19q-3 0-4-4l6-6 6-5v-3c-5-10 7-18 14-10m35-3q3 1 0 7-2 8-6 6c-3-1-3 14 0 19q2 4 7-1c2-3 2-5 2-15 0-12 0-13 2-13q5-2 5 13 1 11 3 13 3 6 6 3 3-2-1-12-3-12 1-16h9q2-2 9 1l6 2 1-2q4-4 6-1l3 17c3 16 3 16 7 24l15 30q1 6-4 5l-8-14-6-12 1 20c1 21 1 23-4 23q-4 2-4-15l-1-27-1-16-9-13c-8-12-8-13-11-13q-6-1-2 6l2 7q0 4 3 2 6-2 6 3-1 4-8 5l-5 2-5 2q-6 0-10-3-2-3-5 1-5 5-12 2-5-1-7-10l-1-3-1 3q-3 7-9 8-7 0-9-11-3-10 2-10 4-1 5 7l2 6q1 0 4-7 6-17 13-12h1c-1-1 2-10 4-11zm-97 10 2 16 1 9h4q5 2 6-1c2-1 2-2-1-11l-3-12 3-1 11 5V82q4-2 6 1l3 23 1 20h2q5 0 5 5 1 6 3 0 3-9 8-2 1 3 2 0 3-7 4-6c5 0 6 7 1 13q-3 3-7 3l-6 1q-5 4-10 0l-2-2v5c0 21-16 42-33 42q-21-1-23-21 0-5 2-6 4-1 6 6 1 12 12 13 14 2 24-15 6-11 1-5-12 18-28 11-7-5-9-17-2-6 1-7 5-3 6 6 1 12 10 12 7 0 13-8 5-8-1-7-11-1-8-12 8-11 17-5l3 2-1-12-4-22q-3 1 0 7c2 6 2 6 0 10l-5 5q-3 3-7 1h-5l-1 16c-1 19-1 20-4 21-4 1-4-2-4-19l1-15-3 1q-3 1-6-2c-2-2-2-2-3-14l-1-12q-2-1-2 10l-1 13q-3 6-8 4c-3-2-4-4-7-15q-4-15 2-14 4-1 5 8l1 5 1-6q0-13 9-12l6 2c2 3 2 4 2 14l1 11 2-1 1-8-2-16q-3-12 2-11 3-1 5 7m163-3q4 10 1 13-4 3-7-7-3-11 2-10zm12-3 3 7q2 6 1 8v16l2 27c2 22 2 21 6 21h3l-1-5-2-23-3-33c-2-16-1-19 3-19 3 0 8 14 6 16v24c5 47 5 48 0 47q-3-2-1 4l2 6q2 1 5-9 7-18 10-16 3 0 7 5 4 7 7 7 4-1 1-33l-1-21-10-12-9-15q0-5 8-1 5 2 6 6l2 6q3 4 1-4 0-10 3-10c4 0 9 10 7 13l-1 8q1 8 4 12l3 3-2-15c-2-16-2-19 1-20q3 0 5 4l4 5h2q6-4 8 9 0 8-4 8-3 0-4-6 1-8-3-5c-1 2-1 3 1 19l2 17 5 7c6 10 12 21 11 22q-2 3-5 2l-5-8-5-8 1 8c0 11 0 11-3 11q-5 3-5-7l-1-16c0-8-1-10-4-15l-4-5v19c1 21 0 25-5 28q-6 5-13-3l-4-5-4 9q-6 14-11 15-9-1-11-16-1-8-5-1c-3 5-12 13-19 17q-8 4-8-2-1-2 6-6c9-5 17-14 17-18l-5-78q2-4 5-1m89 5 4 6q1 1-2 3l-2 2 4 24q4 25 4 35c0 10 0 11-3 17q-7 13-19 14-8 0-7-2-2-4 7-6 15-2 14-23a708 708 0 0 0-8-75c3-2 3-1 8 5m-211 19 1 4q0 3 2 2 5 0 5 4c0 4-9 6-13 2-4-5 0-17 5-12m108 1h2l4-1q4 2 0 7-7 6-11-1v-5q3-2 5 0m55 2q3 4-1 6-2 0-1 5t-1 6q-1 2-10-6-8-7-6-9 3-4 7 0l2 2 2-3q5-3 8-1m-131 13c3 2 6 14 6 17q-1 6 6 1l10-4q5-1 7-4 4-9 10-12 10 0 11 9 0 7-16 13l-2 1 13 1c16 0 16 0 13 9q-2 7-4 7l-10 2q-19 3-17 9 1 2 4 3 6 3 3 7l-7 1q-13-2-21-10l-3-3-2 3q-7 10-19 13-10 2-15-10l-5 2q-18 10-19 8l-2-3c0-2 1-2 15-11l9-6q1-3 5-4c3 1 10-5 12-9q3-6-1-15l-2-8q1-5 6-6c3 0 8 5 8 7q-1 4-4 3v1l1 10c1 9-1 13-10 21l-7 6 2 3q5 9 15-2 10-8 10-23 0-10-6-24v-4q3-4 6 1m17 2q2 3 4 0 11-3 5 5c-4 5-12 5-15-1v-4zm118 5 1 2q1 2-7 8c-8 6-9 7-11 5q-5-4 6-10c8-6 8-6 11-5m-229 3q3 2-10 10-12 8-13 3-5-3 9-10 13-8 14-3m229 10c3 2 4 9 3 11q-3 3-6 1c-2-2-3-11-1-13q1-2 4 1m-172 7q3 3 2 7 1 5-3 5-3 1-3-3l-2-4q-3-3-1-6 4-2 7 1m-79 9 1 8q0 9 3 6 4-1 4 3-1 7-7 7-7-1-7-14-1-9 2-10zm168 12q0 4 3 2t4 3q-2 6-8 8l-4-2q-3-3-4-2-4 0-5-4l5-6q7-6 7-4 3 1 2 5m102 3q4 4 1 9-7 7-7-4t6-5m-42 73c0 2 1 2 12 2q24-1 22 11 0 7-6 10c-4 1-31 2-34 0q-2-1-2-6v-4h-82l-74-1c-16 0-28-10-28-10h92c91 0 92-1 92-2q-1-3 4-5c5-2 4 4 4 5\"/><path d=\"m195 86 1 1 1-1-1-1q-2 0-1 1m84 5q-2 2 1 5l3 3-1-4-1-5zm-125 45q-3 3-1 4 5-1 6-4zm110-7q-4 5 0 3 6-4 2-4zm-31 30q0 6 4 8l5 4q3 2 2-3 0-3 4-7 4-3 2-4l-13-3h-5zm104 101q-1 3 13 2c11 0 13 0 14-2l-13-1z\"/></g></svg>","688":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#c6363c\" d=\"M0 0h513v114H0z\"/><path fill=\"#0c4076\" d=\"M0 114h513v114H0z\"/><path fill=\"#FFF\" d=\"M0 228h513v114H0z\"/><path fill=\"#c6363c\" d=\"M120 96.8v85.1c0 48.4 63.3 63.3 63.3 63.3s63.3-14.8 63.3-63.3V96.8H120z\"/><g fill=\"#edb92e\"><path d=\"M146.1 111.6h74.2V82l-14.8 7.4-22.3-22.3L161 89.4 146.1 82zM231.7 193.8l-48.3-48.2-48.2 48.2 15.7 15.7 32.5-32.5 32.5 32.5z\"/></g><path fill=\"#FFF\" d=\"M231.7 148.7h-22.5c1.3-2.2 2-4.7 2-7.4 0-8.2-6.6-14.8-14.8-14.8-5.7 0-10.6 3.2-13.1 7.8-2.5-4.7-7.4-7.8-13.1-7.8-8.2 0-14.8 6.6-14.8 14.8 0 2.7.7 5.2 2 7.4h-22.1c0 8.2 7.1 14.8 15.3 14.8h-.6c0 8.2 6.6 14.8 14.8 14.8 0 7.3 5.2 13.3 12.1 14.6l-11.7 26.4c5.6 2.3 11.7 3.5 18.1 3.5s12.5-1.3 18.1-3.5L189.9 193c6.9-1.3 12.1-7.3 12.1-14.6 8.2 0 14.8-6.6 14.8-14.8h-.5c8.2 0 15.4-6.7 15.4-14.9z\"/></svg>","703":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 85.333 512 341.333\"><path fill=\"#FFF\" d=\"M0 85.337h512v341.326H0z\"/><path fill=\"#0052B4\" d=\"M0 196.641h512v118.717H0z\"/><path fill=\"#D80027\" d=\"M0 315.359h512v111.304H0z\"/><path fill=\"#FFF\" d=\"M129.468 181.799v85.136c0 48.429 63.267 63.267 63.267 63.267S256 315.362 256 266.935v-85.136H129.468z\"/><path fill=\"#D80027\" d=\"M146.126 184.294v81.941c0 5.472 1.215 10.64 3.623 15.485h85.97c2.408-4.844 3.623-10.012 3.623-15.485v-81.941h-93.216z\"/><path fill=\"#FFF\" d=\"M221.301 241.427h-21.425v-14.283h14.284v-14.283h-14.284v-14.284h-14.283v14.284h-14.282v14.283h14.282v14.283h-21.426v14.284h21.426v14.283h14.283v-14.283h21.425z\"/><path fill=\"#0052B4\" d=\"M169.232 301.658c9.204 5.783 18.66 9.143 23.502 10.636 4.842-1.494 14.298-4.852 23.502-10.636 9.282-5.833 15.79-12.506 19.484-19.939a24.878 24.878 0 0 0-14.418-4.583c-1.956 0-3.856.232-5.682.657-3.871-8.796-12.658-14.94-22.884-14.94-10.227 0-19.013 6.144-22.884 14.94a25.048 25.048 0 0 0-5.682-.657 24.88 24.88 0 0 0-14.418 4.583c3.691 7.433 10.198 14.106 19.48 19.939z\"/></svg>","704":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 85.333 512 341.333\"><path fill=\"#D80027\" d=\"M196.641 85.337H0v341.326h512V85.337z\"/><path fill=\"#FFDA44\" d=\"m256 157.279 22.663 69.747H352l-59.332 43.106 22.664 69.749L256 296.774l-59.332 43.107 22.664-69.749L160 227.026h73.337z\"/></svg>","705":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><path fill=\"#FF0D0B\" d=\"M0 0h240v160H0V0z\"/><path fill=\"#0E55BD\" d=\"M0 0h240v106.7H0V0z\"/><path fill=\"#FFF\" d=\"M0 0h240v53.3H0V0z\"/><path fill=\"#0E55BD\" d=\"M99.5 30.8c-12.4-5.5-26.4-5.5-38.8 0-2.2 28.7 4.4 44.8 19.3 48.7 14.9-3.9 21.5-20 19.5-48.7z\"/><g fill=\"#FF0\"><path d=\"m82 37.1-1.5.1-.5-1.3-.5 1.3-1.5-.1.8 1.2-.8 1.2 1.5-.2.5 1.2.5-1.2 1.5.2-.8-1.2zM76.5 29.7l-1.4.2-.6-1.4-.6 1.4-1.4-.2.8 1.2-.8 1.2 1.4-.1.6 1.3.6-1.3 1.4.1-.8-1.2zM87.5 29.7l-1.4.2-.6-1.4-.6 1.4-1.4-.2.8 1.2-.8 1.2 1.4-.1.6 1.3.6-1.3 1.4.1-.8-1.2z\"/></g><path fill=\"#FFF\" d=\"m87.9 48.7-3.1 4.1-4.7-9.3-4.7 9.3-3.1-4.1-7.9 10.4c0 .5.1.9.3 1.5 2.1 7.6 8 13.7 15.5 16.3 7.5-2.5 13.3-8.7 15.5-16.3.1-.4.3-.9.3-1.5l-8.1-10.4z\"/><path fill=\"#0E55BD\" d=\"M64.5 60.5c.8 2.8 3.7 4.4 6.4 3.6.4-.1.8-.3 1.2-.5 1.6-.9 3.6-.9 5.2 0s3.6.9 5.2 0 3.6-.9 5.2 0c2.5 1.5 5.7.5 7.1-1.9.3-.4.4-.8.5-1.2l.3.1v3.9c-.9 0-1.9.3-2.7.7-1.6.9-3.6.9-5.2 0s-3.6-.9-5.2 0-3.6.9-5.2 0-3.6-.9-5.2 0-3.6.9-5.2 0c-.8-.4-1.7-.7-2.7-.7v-3.9\"/><path fill=\"#0E55BD\" d=\"M64.5 63.6c.8 2.8 3.7 4.4 6.4 3.6.4-.1.8-.3 1.2-.5 1.6-.9 3.6-.9 5.2 0s3.6.9 5.2 0 3.6-.9 5.2 0c2.5 1.5 5.7.5 7.1-1.9.3-.4.4-.8.5-1.2l.3.1v3.9c-.9 0-1.9.3-2.7.7-1.6.9-3.6.9-5.2 0s-3.6-.9-5.2 0-3.6.9-5.2 0-3.6-.9-5.2 0-3.6.9-5.2 0c-.8-.4-1.7-.7-2.7-.7v-3.9\"/><path fill=\"#FF0D0B\" d=\"m99.5 30.8-1.6 24.8c-.7 10.5-7.8 19.7-17.9 22.9-10.1-3.2-17.2-12.3-17.9-22.9l-1.6-24.8c-.5.3-.9.4-1.5.7l1.5 24.1C61.3 66.9 69.1 76.7 80 80c10.9-3.3 18.7-13.1 19.3-24.4l1.5-24.1c-.4-.3-.9-.6-1.3-.7z\"/></svg>","710":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 85.333 512 341.333\"><path fill=\"#FFF\" d=\"M0 85.337h512v341.326H0z\"/><path d=\"M114.024 256.001 0 141.926v228.17z\"/><path fill=\"#ffb915\" d=\"M161.192 256 0 94.7v47.226l114.024 114.075L0 370.096v47.138z\"/><path fill=\"#007847\" d=\"M509.833 289.391c.058-.44.804-.878 2.167-1.318v-65.464H222.602L85.33 85.337H0V94.7L161.192 256 0 417.234v9.429h85.33l137.272-137.272h287.231z\"/><path fill=\"#000c8a\" d=\"M503.181 322.783H236.433l-103.881 103.88H512v-103.88z\"/><path fill=\"#e1392d\" d=\"M503.181 189.217H512V85.337H132.552l103.881 103.88z\"/></svg>","724":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 22.5 15\"><path fill=\"#FFF\" d=\"M0 0h22.5v15H0V0z\"/><path fill=\"#D03433\" d=\"M0 0h22.5v4H0V0zm0 11h22.5v4H0v-4z\"/><path fill=\"#FBCA46\" d=\"M0 4h22.5v7H0V4z\"/><path fill=\"#FFF\" d=\"M7.8 7h1v.5h-1V7z\"/><path fill=\"#A41517\" d=\"M7.2 8.5c0 .3.3.5.6.5s.6-.2.6-.5L8.5 7H7.1l.1 1.5zM6.6 7c0-.3.2-.5.4-.5h1.5c.3 0 .5.2.5.4V7l-.1 1.5c-.1.6-.5 1-1.1 1-.6 0-1-.4-1.1-1L6.6 7z\"/><path fill=\"#A41517\" d=\"M6.8 7.5h2V8h-.5l-.5 1-.5-1h-.5v-.5zM5.3 6h1v3.5h-1V6zm4 0h1v3.5h-1V6zm-2.5-.5c0-.3.2-.5.5-.5h1c.3 0 .5.2.5.5v.2c0 .2-.1.3-.3.3H7c-.1 0-.2-.1-.2-.2v-.3z\"/></svg>","752":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#004F8E\" d=\"M0 0h513v342H0z\"/><path fill=\"#F6C500\" d=\"M192.4.3h-64.2v138.8H0v64.1h128.2V342h64.2V203.2H513v-64.1H192.4z\"/></svg>","756":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 768 512\"><path fill=\"red\" d=\"M0 0h768v512H0V0z\"/><path fill=\"#FFF\" d=\"M336 96h96v112h112v96H432v112h-96V304H224v-96h112V96z\"/></svg>","784":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#00843d\" d=\"M0 0h513v114H0z\"/><path d=\"M0 228h513v114H0z\"/><path fill=\"#c8102e\" d=\"M0 0h171v342H0z\"/></svg>","788":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 85.333 512 341.333\"><path fill=\"#D80027\" d=\"M0 85.331h512v341.337H0z\"/><circle fill=\"#FFF\" cx=\"256\" cy=\"255.994\" r=\"96\"/><g fill=\"#D80027\"><path d=\"m267.826 219.291 16.47 22.695 26.673-8.649-16.496 22.676 16.468 22.695-26.664-8.681-16.495 22.676.017-28.04-26.664-8.682 26.674-8.648z\"/><path d=\"M277.818 312.724c-31.33 0-56.727-25.397-56.727-56.727s25.397-56.727 56.727-56.727c9.769 0 18.96 2.47 26.985 6.819-12.589-12.31-29.804-19.909-48.803-19.909-38.558 0-69.818 31.259-69.818 69.818s31.26 69.818 69.818 69.818c18.999 0 36.215-7.599 48.803-19.909-8.026 4.347-17.216 6.817-26.985 6.817z\"/></g></svg>","804":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 85.333 512 341.333\"><path fill=\"#FFDA44\" d=\"M0 85.337h512v341.326H0z\"/><path fill=\"#338AF3\" d=\"M0 85.337h512V256H0z\"/></svg>","818":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 513 342\"><path fill=\"#FFF\" d=\"M0 0h513v342H0z\"/><path fill=\"#D80027\" d=\"M0 0h513v114H0z\"/><path d=\"M0 228h513v114H0z\"/><path fill=\"#C09300\" d=\"M220.3 204.4s0-58.4 4.5-64.7c3.1-4.3 16.8 5.2 22.7 4.5 0 0 4.2-7.5 4.5-12 .3-4.6-1.1-7.6-4.9-6.2 0 0-1.2-2.1.5-3.3 1.6-1.2 5.6.1 5.6.1s-.5-1 1.6-.9c2.9.2 7.2 1.4 7.4 5.6.2 3.1.3 7.7.4 8.7.7 6.8 2.7 8.7 2.7 8.7s18.4-9.2 22-5.2c3.3 3.8 4.5 64.7 4.5 64.7l-18.1-16.8 12.1 29.5s-14.4 2.4-28.9 2.4c-14.5 0-31.1-4.2-31.1-4.2l13.8-28.2-19.3 17.3z\"/></svg>"};
+  function bandiera(iso) {
+    const svg = BANDIERE[iso];
+    return svg ? `<img class="bandiera" src="data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}" alt="" width="24" height="16">` : "";
+  }
+
+  // ---------- Appuntamenti (campo «dataora» della scheda: AAAA-MM-GGTHH:MM, ora del telefono) ----------
+  const RE_DATAORA = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/;
+  const dueC = (n) => String(n).padStart(2, "0");
+  const chiaveGiorno = (d) => `${d.getFullYear()}-${dueC(d.getMonth() + 1)}-${dueC(d.getDate())}`;
+  const dataDaChiave = (k) => { const [a, m, g] = k.split("-").map(Number); return new Date(a, m - 1, g || 1); };
+  const campoAppuntamento = () => IF.tuttiICampi(S).find((c) => c.tipo === "dataora");
+  function appuntamentoDi(scheda) {
+    const c = campoAppuntamento();
+    const v = c && scheda.dati ? scheda.dati[c.id] : "";
+    return RE_DATAORA.test(v || "") ? v : "";
+  }
+  function dataOraAppuntamento(v) {
+    if (!RE_DATAORA.test(v || "")) return String(v || "");
+    const d = dataDaChiave(v.slice(0, 10));
+    return `${d.toLocaleDateString("it-IT", { weekday: "short", day: "numeric", month: "short" })}, ${v.slice(11)}`;
+  }
+
   // ---------- Avvio ----------
   async function avvio() {
     archivioInMemoria = await DB.inMemoria();
@@ -13987,6 +14062,12 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
 
     if (CFG.modalita === "demo" && !(await DB.leggi("demo-esempi-v2", false))) await creaEsempi();
     if (FILE && !IF.impostazioni.dispositivo) { IF.impostazioni.dispositivo = IF.uuid(); await salvaImpostazioni(); }
+    // campi della scheda cambiati con la 1.8.0: si convertono le schede già sul telefono, senza toccarne versione e stato
+    try {
+      for (const s of await DB.tutteLeSchede()) {
+        if (IF.convertiDati(s.dati)) await DB.aggiornaScheda(s.id, (x) => { const n = IF.convertiDati(x.dati); if (n) x.dati = n; });
+      }
+    } catch (e) { /* si riprova alla prossima apertura */ }
 
     try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
     if ("serviceWorker" in navigator && location.protocol === "https:") {
@@ -14083,6 +14164,14 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
   }
   async function collegaAccount(a) {
     const prima = IF.impostazioni.account;
+    if (prima && prima.id && prima.id !== a.id) {
+      // in sede il nome di chi ha compilato viene dall'account del file: le schede non ancora esportate
+      // entrerebbero con il nome del nuovo account
+      const n = (await DB.tutteLeSchede()).filter((x) => !x.esempio && (x.stato === "bozza" || x.stato === "in_coda")).length;
+      if (n && !(await conferma("Prima esporta le schede?",
+        `Sul telefono ${n === 1 ? "c'è 1 scheda non ancora esportata" : `ci sono ${n} schede non ancora esportate`}, dell'account di ${prima.nome}. Se colleghi l'account di ${a.nome}, in sede ${n === 1 ? "entrerà" : "entreranno"} con il nome di ${a.nome}. Per ${n === 1 ? "tenerla" : "tenerle"} a nome di ${prima.nome}: premi «Annulla», ${n === 1 ? "completala ed esportala" : "completale ed esportale"} con «Esporta», poi inquadra di nuovo il QR.`,
+        "Collega lo stesso"))) return false;
+    }
     IF.impostazioni.account = { ...a, il: new Date().toISOString() };
     IF.impostazioni.compilatrice = a.nome;
     await salvaImpostazioni();
@@ -14095,8 +14184,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     if (!testo) return false;
     const a = codiceAccount(testo);
     if (!a) { avviso("Questo non è il QR di un account: chiedi in sede il «QR del telefono» del tuo account", "errore"); return false; }
-    await collegaAccount(a);
-    return true;
+    return (await collegaAccount(a)) !== false;
   }
   async function attivaDaScansione() {
     const testo = await IF.QR.apri("il QR di attivazione mostrato in sede");
@@ -14113,7 +14201,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
         <ol class="passi-installa">
           <li>Tocca <strong>Condividi</strong> nella barra di Safari (il quadrato con la freccia verso l'alto).</li>
           <li>Scegli <strong>«Aggiungi alla schermata Home»</strong> e poi <strong>«Aggiungi»</strong>.</li>
-          <li>Apri <strong>Interviste</strong> dall'icona${dopoIPhone ? `, tocca <strong>${FILE ? "«Inquadra il QR del tuo account»" : "«Attiva con il QR»"}</strong> e inquadra di nuovo lo stesso QR` : FILE ? " e imposta la fiera in Impostazioni" : " ed entra con il tuo utente"}.</li>
+          <li>Apri <strong>Interviste</strong> dall'icona${dopoIPhone ? `, tocca <strong>${FILE ? "«Inquadra il QR del tuo account»" : "«Attiva con il QR»"}</strong> e inquadra di nuovo lo stesso QR` : FILE ? " e imposta l'evento in Impostazioni" : " ed entra con il tuo utente"}.</li>
         </ol>
         ${dopoIPhone ? `<p class="nota">Su iPhone l'app sulla schermata Home tiene i suoi dati separati da Safari: per questo il collegamento si fa dall'icona.</p>` : ""}`
       : richiestaInstallazione ? `
@@ -14140,12 +14228,13 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     if (x.startsWith("#scheda/")) return "scheda";
     if (x === "#impostazioni") return "impostazioni";
     if (x === "#riepilogo") return "riepilogo";
-    if (x === "#info" || x === "#info-rete") return "info";
+    if (x === "#info" || x === "#info-rete" || x === "#info-registrazioni") return "info";
+    if (x === "#calendario") return "calendario";
     return "lista";
   }
 
   // Profondita' delle schermate: decide il verso della transizione (avanti / indietro)
-  const PROFONDITA = { lista: 0, riepilogo: 0, info: 0, impostazioni: 0, scheda: 1 };
+  const PROFONDITA = { lista: 0, riepilogo: 0, calendario: 0, info: 0, impostazioni: 0, scheda: 1 };
   let vistaPrecedente = null;
   let primoDisegno = true;   // primo disegno dopo l'apertura dell'app
   let inTransizione = false; // durante la transizione tra schermate niente animazioni interne (sarebbero invisibili e pesanti)
@@ -14159,12 +14248,13 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       if (pulisciVista) { pulisciVista(); pulisciVista = null; }
       window.scrollTo(0, 0);
       aggiornaTabbar();
-      vista.dataset.v = daCollegare() ? "collega" : location.hash === "#info-rete" ? "info-rete" : v;
+      vista.dataset.v = daCollegare() ? "collega" : location.hash === "#info-rete" ? "info-rete" : location.hash === "#info-registrazioni" ? "info-registrazioni" : v;
       if (daCollegare()) return vistaCollega();
       if (v === "scheda") return vistaScheda(decodeURIComponent(location.hash.slice(8)));
       if (v === "impostazioni") return vistaImpostazioni();
       if (v === "riepilogo") return vistaRiepilogo();
-      if (v === "info") return vistaInfo(location.hash === "#info-rete" ? "rete" : "prezzi");
+      if (v === "info") return vistaInfo(location.hash === "#info-rete" ? "rete" : location.hash === "#info-registrazioni" ? "registrazioni" : "prezzi");
+      if (v === "calendario") return vistaCalendario();
       return vistaElenco();
     };
     const movimentoRidotto = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -14189,6 +14279,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
   const TAB = [
     { id: "lista", href: "#lista", testo: "Interviste", icona: "lista" },
     { id: "riepilogo", href: "#riepilogo", testo: "Riepilogo", icona: "grafico" },
+    { id: "calendario", href: "#calendario", testo: "Calendario", icona: "calendario" },
     { id: "info", href: "#info", testo: "Info", icona: "info" },
     { id: "impostazioni", href: "#impostazioni", testo: "Impostazioni", icona: "ingranaggio" }
   ];
@@ -14317,7 +14408,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       const iso = new Date(adesso - minFa * 60000).toISOString();
       return {
         id: IF.uuid(), esempio: true, creataIl: iso, modificataIl: iso, intervistaIl: iso,
-        fiera: "Fiera di prova", compilatrice: "Collega di prova", dati, stato,
+        fiera: "Evento di prova", compilatrice: "Collega di prova", dati, stato,
         versione: 1, versioneInviata: stato === "importata" ? 1 : 0,
         datiInviatiVersione: stato === "importata" ? 1 : 0,
         inCodaIl: stato !== "bozza" ? iso : null,
@@ -14330,14 +14421,14 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       base(95, { nome: "Contatto di esempio", azienda: "Esempio Ospedale Nord", ruolo: "Responsabile acquisti", paese: "Germania",
         modalita: "Evento", nostra_fabbricazione: ["Suture", "Emostatico"], identificazione: ["Potenziale cliente"],
         interesse: "Interesse forte e concreto", giudizio: "A – Ottimo / alto potenziale",
-        note_generali: "Scheda di esempio, già importata in sede.", azione_followup: "Inviare listino" }, "importata"),
+        nota_finale: "Scheda di esempio, già importata in sede.", azione_followup: "Inviare listino" }, "importata"),
       base(30, { nome: "Fornitore di esempio", azienda: "Esempio Componenti Srl", paese: "Italia",
         modalita: "Evento", identificazione: ["Fornitore"], interesse: "Interessato / curioso",
-        note_generali: "Scheda di esempio rimasta in coda: parte appena apri l'app." }, "in_coda"),
-      base(5, { nome: "", azienda: "Esempio Distribuzione SA", paese: "Spagna", modalita: "Evento", identificazione: ["Progetto"] }, "bozza")
+        nota_finale: "Scheda di esempio rimasta in coda: parte appena apri l'app." }, "in_coda"),
+      base(5, { nome: "", azienda: "Esempio Distribuzione SA", paese: "Spagna", modalita: "Evento", identificazione: ["R&D"] }, "bozza")
     ];
     for (const e of esempi) await DB.salvaScheda(e);
-    if (!IF.impostazioni.fiera) IF.impostazioni.fiera = "Fiera di prova";
+    if (!IF.impostazioni.fiera) IF.impostazioni.fiera = "Evento di prova";
     if (!IF.impostazioni.compilatrice) IF.impostazioni.compilatrice = "Collega di prova";
     await salvaImpostazioni();
     await DB.scrivi("demo-esempi-v2", true);
@@ -14507,8 +14598,15 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     if (IF.adapter && IF.adapter.nome === "server" && !IF.adapter.haAccesso()) {
       out.push({ icona: "attenzione", classe: "errore", testo: "Entra con il tuo utente", sotto: "Serve una volta sola, poi le schede partono da sole", azione: "Entra", href: "#impostazioni" });
     }
+    if (suIPhone() && !inApp()) {
+      // Safari puo' cancellare i dati di un sito non aperto per 7 giorni; l'app sulla schermata Home no
+      const qui = schede.some((s) => !s.esempio && (s.stato === "bozza" || s.stato === "in_coda"));
+      out.push({ icona: "attenzione", classe: "attenzione", testo: "Usa l'app dalla schermata Home",
+        sotto: qui ? "Da Safari le schede possono sparire dopo 7 giorni senza aprirla. Esporta subito quelle fatte qui: l'app installata non le vede." : "Da Safari le schede possono sparire dopo 7 giorni senza aprirla",
+        azione: "Come fare", installa: true });
+    }
     if (!IF.impostazioni.fiera || !IF.impostazioni.compilatrice) {
-      out.push({ icona: "ingranaggio", testo: FILE ? "Imposta la fiera" : "Imposta fiera e nome", sotto: "Viene aggiunta a ogni nuova scheda", azione: "Imposta", href: "#impostazioni" });
+      out.push({ icona: "ingranaggio", testo: FILE ? "Imposta l'evento" : "Imposta evento e nome", sotto: "Viene aggiunta a ogni nuova scheda", azione: "Imposta", href: "#impostazioni" });
     }
     const daEsportare = schede.filter((s) => s.stato === "in_coda" && !s.esempio).length;
     if (FILE && daEsportare && new Date().getHours() >= 17) {
@@ -14541,10 +14639,12 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     const sg = document.getElementById("suggerimenti");
     if (sg) {
       sg.innerHTML = suggerimenti(schede).map((x) => `
-      <a class="suggerimento-card ${x.classe || ""}" href="${x.href || "#lista"}"${x.esporta ? " data-esporta" : ""}>${icona(x.icona)}
+      <a class="suggerimento-card ${x.classe || ""}" href="${x.href || "#lista"}"${x.esporta ? " data-esporta" : ""}${x.installa ? " data-installa" : ""}>${icona(x.icona)}
         <span class="testo"><strong>${h(x.testo)}</strong><span>${h(x.sotto)}</span></span><span class="azione">${h(x.azione)}</span></a>`).join("");
       const se = sg.querySelector("[data-esporta]");
       if (se) se.onclick = (e) => { e.preventDefault(); esportaPerSede(false); };
+      const si = sg.querySelector("[data-installa]");
+      if (si) si.onclick = (e) => { e.preventDefault(); guidaInstallazione(false); };
     }
     if (!schede.length) {
       box.innerHTML = `<div class="vuoto"><strong>Nessuna intervista</strong><span>Tocca il pulsante + in basso per compilare la prima scheda. Funziona anche senza rete.</span></div>`;
@@ -14565,7 +14665,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
           <span class="riga-corpo">
             <span class="riga-titolo">${h(aziendaS || nomeS || (paeseS ? `Senza nome · ${paeseS}` : "Senza nome"))}${s.esempio ? `<span class="tag-esempio">Esempio</span>` : ""}</span>
             <span class="riga-sotto">${h(sotto || "Contatto non indicato")}</span>
-            <span class="riga-meta"><span>${IF.ora(s.intervistaIl)}</span>${livelloHtml(s.dati)}${nAll ? `<span>${nAll} ${nAll === 1 ? "allegato" : "allegati"}</span>` : ""}${s.sunto ? `<span class="meta-sunto">${icona("scintilla")}Sunto</span>` : ""}</span>
+            <span class="riga-meta"><span>${IF.ora(s.intervistaIl)}</span>${appuntamentoDi(s) ? `<span class="meta-appuntamento">Appuntamento ${h(dataOraAppuntamento(appuntamentoDi(s)))}</span>` : ""}${livelloHtml(s.dati)}${nAll ? `<span>${nAll} ${nAll === 1 ? "allegato" : "allegati"}</span>` : ""}${s.sunto ? `<span class="meta-sunto">${icona("scintilla")}Sunto</span>` : ""}</span>
           </span>
           ${statoHtml(s)}
         </a></li>`;
@@ -14606,9 +14706,8 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     // Sezioni a fisarmonica: chiuse mostrano quanti campi sono compilati e le risposte date,
     // aperte una alla volta, cosi' la scheda non diventa una pagina lunghissima da scorrere.
     const conQr = S.sezioni.some((sez) => sez.scansioneQr);
-    // pulsante «Note» della barra: la sezione Note (non le note in fondo alle singole sezioni)
-    let sezNote = S.sezioni.findIndex((sez) => sez.id === "note");
-    if (sezNote < 0) sezNote = S.sezioni.findIndex((sez) => sez.campi.some((c) => c.tipo === "testolungo" && !c.nota));
+    // pulsante «Note» della barra: solo se la scheda ha una sezione Note (dalla 1.8.0 non c'è più: bastano le note delle sezioni)
+    const sezNote = S.sezioni.findIndex((sez) => sez.id === "note");
     const sezioni = S.sezioni.map((sez, i) => `
       <section class="sezione${sez.segnaposto ? " segnaposto" : ""}" data-sez="${i}">
         <button type="button" class="sezione-testa" id="sezT${i}" aria-expanded="false" aria-controls="sezC${i}">
@@ -14631,7 +14730,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     vista.innerHTML = `
       <div class="testata-scheda">
         <div class="titolo-scheda"><span id="prioritaScheda"></span><h1 id="titoloScheda"></h1></div>
-        <p class="meta-riga"><span class="codice" title="${h(scheda.id)}">${IF.codiceBreve(scheda.id)}</span><span>${h(scheda.fiera || "Fiera non indicata")}</span><span>${IF.dataOra(scheda.intervistaIl)}</span><span>${h(scheda.compilatrice || "")}</span></p>
+        <p class="meta-riga"><span class="codice" title="${h(scheda.id)}">${IF.codiceBreve(scheda.id)}</span><span><button type="button" id="btnFiera" style="background:none;border:0;padding:0;font:inherit;color:var(--accent-testo);text-decoration:underline;cursor:pointer" title="Cambia l'evento di questa scheda">${h(scheda.fiera || "Evento non indicato")}</button></span><span>${IF.dataOra(scheda.intervistaIl)}</span><span>${h(scheda.compilatrice || "")}</span></p>
         <div class="avanzamento" id="avanzamentoScheda"></div>
         <div id="avvisoScheda"></div>
         <div id="suntoScheda"></div>
@@ -14703,13 +14802,14 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       const dati = leggiModulo();
       const cambiata = JSON.stringify(dati) !== JSON.stringify(scheda.dati) || motivo === "allegati";
       if (!cambiata) return false;
-      const attuale = await DB.scheda(scheda.id);
+      // lettura e scrittura nella stessa transazione: un allegato salvato nello stesso istante non si perde
+      const attuale = await DB.aggiornaScheda(scheda.id, (x) => {
+        x.dati = dati;
+        x.versione = (x.versione || 1) + 1;
+        x.modificataIl = new Date().toISOString();
+        if (x.stato === "inviata" || x.stato === "importata") x.stato = "bozza";
+      });
       if (!attuale) return false; // scheda eliminata nel frattempo
-      attuale.dati = dati;
-      attuale.versione = (attuale.versione || 1) + 1;
-      attuale.modificataIl = new Date().toISOString();
-      if (attuale.stato === "inviata" || attuale.stato === "importata") attuale.stato = "bozza";
-      await DB.salvaScheda(attuale);
       scheda = attuale;
       aggiornaIntestazione();
       return true;
@@ -14770,9 +14870,9 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
           if (!IF.campoVisibile(c, scheda.dati)) continue;
           const v = scheda.dati[c.id];
           const pieno = Array.isArray(v) ? v.length : (v !== undefined && v !== null && String(v).trim() !== "" && v !== false);
-          if (!c.nota) { tot++; if (pieno) fatti++; }
+          if (!c.nota && !c.facoltativo) { tot++; if (pieno) fatti++; }
           if (!pieno) continue;
-          parti.push(c.tipo === "sino" ? c.etichetta : Array.isArray(v) ? v.join(", ") : String(v));
+          parti.push(c.tipo === "sino" ? c.etichetta : Array.isArray(v) ? v.join(", ") : c.tipo === "dataora" ? dataOraAppuntamento(v) : String(v));
         }
         const n = document.getElementById(`sezN${i}`), r = document.getElementById(`sezR${i}`);
         if (!n) return;
@@ -14906,12 +15006,13 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
         avviso("Compila i campi obbligatori evidenziati");
         return;
       }
-      const attuale = await DB.scheda(scheda.id);
-      attuale.stato = "in_coda";
-      attuale.inCodaIl = new Date().toISOString();
-      attuale.compilatrice = attuale.compilatrice || IF.impostazioni.compilatrice;
-      attuale.fiera = attuale.fiera || IF.impostazioni.fiera;
-      await DB.salvaScheda(attuale);
+      const attuale = await DB.aggiornaScheda(scheda.id, (x) => {
+        x.stato = "in_coda";
+        x.inCodaIl = new Date().toISOString();
+        x.compilatrice = x.compilatrice || IF.impostazioni.compilatrice;
+        x.fiera = x.fiera || IF.impostazioni.fiera;
+      });
+      if (!attuale) { avviso("La scheda non c'è più sul telefono", "errore"); location.hash = "#lista"; return; }
       if (FILE) { avviso("Scheda completa: la sera la esporti con «Esporta»"); location.hash = "#lista"; return; }
       avviso(navigator.onLine ? "Scheda in coda: invio in corso" : "Scheda in coda: partirà appena c'è rete");
       location.hash = "#lista";
@@ -14961,13 +15062,13 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       const a = { id: IF.uuid(), schedaId: scheda.id, tipo, nome, mime, blob, dimensione: blob.size, caricato: false, creatoIl: new Date().toISOString() };
       await DB.salvaAllegato(a);
       // nuova versione della scheda: l'allegato partira' con il prossimo invio
-      const attuale = await DB.scheda(scheda.id);
+      const attuale = await DB.aggiornaScheda(scheda.id, (x) => {
+        x.allegatiDaRimuovere = (x.allegatiDaRimuovere || []).filter((n) => n !== nome);
+        x.versione = (x.versione || 1) + 1;
+        x.modificataIl = new Date().toISOString();
+        if (x.stato === "inviata" || x.stato === "importata") x.stato = "bozza";
+      });
       if (!attuale) return;
-      attuale.allegatiDaRimuovere = (attuale.allegatiDaRimuovere || []).filter((n) => n !== nome);
-      attuale.versione = (attuale.versione || 1) + 1;
-      attuale.modificataIl = new Date().toISOString();
-      if (attuale.stato === "inviata" || attuale.stato === "importata") attuale.stato = "bozza";
-      await DB.salvaScheda(attuale);
       if (!document.body.contains(modulo)) return; // la vista e' gia' stata chiusa (es. registrazione fermata uscendo)
       scheda = { ...attuale, dati: scheda.dati };
       aggiornaIntestazione();
@@ -14981,9 +15082,10 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       const all = (await DB.allegatiDi(scheda.id)).find((x) => x.id === idAll);
       if (!all) return;
       await DB.eliminaAllegato(idAll);
-      const attuale = await DB.scheda(scheda.id);
-      if (all.caricato) attuale.allegatiDaRimuovere = [...new Set([...(attuale.allegatiDaRimuovere || []), all.nome])];
-      await DB.salvaScheda(attuale);
+      const attuale = await DB.aggiornaScheda(scheda.id, (x) => {
+        if (all.caricato) x.allegatiDaRimuovere = [...new Set([...(x.allegatiDaRimuovere || []), all.nome])];
+      });
+      if (!attuale) return;
       scheda = { ...attuale, dati: scheda.dati };
       await salva("allegati");
       disegnaAllegati();
@@ -15164,11 +15266,48 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       avviso(Object.keys(valori).length ? "Dati del biglietto inseriti nella scheda" : "Nessun dato inserito", "ok");
     }
 
+    // la fiera della scheda si può correggere anche dopo il «Completa» (vale per l'esportazione successiva)
+    document.getElementById("btnFiera").onclick = async () => {
+      const usate = [...new Set([IF.impostazioni.fiera, ...(await DB.tutteLeSchede()).filter((x) => !x.esempio).map((x) => x.fiera)]
+        .map((x) => String(x || "").trim()).filter(Boolean))].sort((x, y) => x.localeCompare(y, "it"));
+      const { d, chiudi } = apriFoglio(`<h2>Evento di questa scheda</h2>
+        <div class="campo"><label class="etichetta" for="fieraScheda">Evento</label>
+          <input id="fieraScheda" type="text" list="fiereUsate" value="${h(scheda.fiera || "")}" autocomplete="off">
+          <datalist id="fiereUsate">${usate.map((x) => `<option value="${h(x)}">`).join("")}</datalist>
+          <p class="nota">Cambia solo questa scheda. Per le prossime interviste l'evento si sceglie in «Impostazioni».${scheda.stato === "inviata" || scheda.stato === "importata" ? " La scheda è già stata esportata: dopo il cambio premi «Completa» per metterla nel prossimo file, così in sede l'evento si aggiorna." : ""}</p></div>
+        <div class="dialogo-azioni"><button class="btn btn-secondario" type="button" id="fieraNo">Annulla</button>
+          <button class="btn btn-primario" type="button" id="fieraSi">Salva</button></div>`);
+      const inp = d.querySelector("#fieraScheda");
+      d.querySelector("#fieraNo").onclick = chiudi;
+      d.querySelector(".dialogo-velo").onclick = chiudi;
+      d.querySelector("#fieraSi").onclick = async () => {
+        const nuova = inp.value.trim();
+        chiudi();
+        if (nuova === (scheda.fiera || "").trim()) return;
+        const agg = await DB.aggiornaScheda(scheda.id, (x) => {
+          x.fiera = nuova;
+          x.versione = (x.versione || 1) + 1;
+          x.modificataIl = new Date().toISOString();
+          if (x.stato === "inviata" || x.stato === "importata") x.stato = "bozza";
+        });
+        if (!agg) return;
+        scheda = { ...agg, dati: scheda.dati };
+        const bf = document.getElementById("btnFiera");
+        if (bf) bf.textContent = nuova || "Evento non indicato";
+        aggiornaIntestazione();
+        avviso(nuova ? `Evento cambiato: ${nuova}` : "Evento tolto dalla scheda", "ok");
+      };
+    };
+
     document.getElementById("btnElimina").onclick = async () => {
       const giaInviata = scheda.versioneInviata > 0;
-      const ok = await conferma("Eliminare la scheda?",
-        giaInviata ? "La scheda verrà cancellata solo da questo telefono. La copia già arrivata in sede resta." : "La scheda non è mai stata inviata: verrà persa definitivamente.",
-        "Elimina");
+      const dopo = giaInviata && (scheda.versione || 1) > scheda.versioneInviata;
+      const testo = !FILE
+        ? (giaInviata ? "La scheda verrà cancellata solo da questo telefono. La copia già arrivata in sede resta." : "La scheda non è mai stata inviata: verrà persa definitivamente.")
+        : giaInviata
+          ? `La scheda verrà cancellata solo da questo telefono. Il telefono non può sapere se in sede il file è arrivato: elimina solo se ti hanno confermato che la scheda è nel gestionale.${dopo ? " Le modifiche fatte dopo l'ultima esportazione vanno perse." : ""}`
+          : "La scheda non è mai stata esportata: verrà persa definitivamente.";
+      const ok = await conferma("Eliminare la scheda?", testo, "Elimina");
       if (!ok) return;
       clearTimeout(timerSalva);
       await DB.eliminaScheda(scheda.id);
@@ -15178,8 +15317,17 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
 
     pulisciVista = () => {
       clearTimeout(timerSalva);
-      salva();
-      if (modificataQui && scheda.stato === "bozza") avviso("Bozza salvata sul telefono");
+      const idScheda = scheda.id, conRegistrazione = !!registrazione, avvisa = modificataQui;
+      // una bozza mai riempita (un «+» toccato per errore) si cancella da sola uscendo
+      salva().then(async () => {
+        const x = await DB.scheda(idScheda);
+        if (!x || x.stato !== "bozza") return;
+        const vuota = !conRegistrazione && !x.versioneInviata && !x.remoteId
+          && Object.values(x.dati || {}).every((v) => v == null || String(v).trim() === "" || (Array.isArray(v) && !v.length))
+          && !(await DB.allegatiDi(idScheda)).length;
+        if (vuota) { await DB.eliminaScheda(idScheda); if (vistaCorrente() === "lista") disegnaElenco(); return; }
+        if (avvisa) avviso("Bozza salvata sul telefono");
+      }).catch(() => { /* il salvataggio riprova alla prossima apertura */ });
       if (registrazione) registrazione.ferma();
       document.removeEventListener("visibilitychange", suVisibilita);
       urlOggetti.forEach((u) => URL.revokeObjectURL(u));
@@ -15283,13 +15431,16 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       case "testolungo":
         if (c.nota) {
           return `<div class="campo campo-nota" data-id="${c.id}"><label class="etichetta" for="${id}">${icona("matita")}<span>${h(c.etichetta)}</span><span class="suggerimento">facoltative</span></label>
-            <textarea id="${id}" rows="2" placeholder="Note su questa sezione">${h(v)}</textarea></div>`;
+            <textarea id="${id}" rows="2" placeholder="${h(c.aiuto || "Note su questa sezione")}">${h(v)}</textarea></div>`;
         }
         controllo = `<textarea id="${id}" rows="3">${h(v)}</textarea>`; break;
       case "email":
         controllo = `<input id="${id}" type="email" inputmode="email" autocomplete="off" autocapitalize="off" value="${h(v)}">`; break;
       case "telefono":
         controllo = `<input id="${id}" type="tel" inputmode="tel" autocomplete="off" value="${h(v)}">`; break;
+      case "dataora":
+        controllo = `<input id="${id}" type="datetime-local" value="${h(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(v) ? v : "")}">`
+          + (c.facoltativo ? `<span class="suggerimento">facoltativo: la scheda compare nel Calendario in quel giorno</span>` : ""); break;
       case "sino":
         return `<div class="campo campo-sino" data-id="${c.id}"><label class="interruttore" for="${id}">
           <span>${h(c.etichetta)}${obb}</span><input id="${id}" type="checkbox" ${v ? "checked" : ""}><span class="cursore" aria-hidden="true"></span></label></div>`;
@@ -15370,6 +15521,150 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
   }
 
   // ---------- Vista: riepilogo ----------
+  // ---------- Vista: calendario ----------
+  // Mostra le schede di questo telefono che hanno un appuntamento. Da qui si programma un'intervista: si crea subito
+  // una bozza con i dati scritti, che poi si completa come le altre. Cambiando giorno e ora nella scheda, si sposta qui.
+  const calStato = { mese: null, giorno: null };   // mese mostrato (AAAA-MM) e giorno scelto (AAAA-MM-GG)
+  async function vistaCalendario() {
+    barraPrincipale();
+    const oggi = chiaveGiorno(new Date());
+    if (!calStato.giorno) calStato.giorno = oggi;
+    if (!calStato.mese) calStato.mese = calStato.giorno.slice(0, 7);
+    vista.innerHTML = `
+      <header class="titolo-grande"><h1>Calendario</h1><p>Interviste programmate su questo telefono</p></header>
+      <section class="riquadro cal" aria-label="Mese">
+        <div class="cal-testa">
+          <button type="button" class="cal-freccia prima" id="calPrima" aria-label="Mese precedente">${icona("indietro")}</button>
+          <h2 id="calMese" aria-live="polite"></h2>
+          <button type="button" class="cal-freccia dopo" id="calDopo" aria-label="Mese successivo">${icona("indietro")}</button>
+        </div>
+        <div class="cal-settimana" aria-hidden="true">${["L", "M", "M", "G", "V", "S", "D"].map((g) => `<span>${g}</span>`).join("")}</div>
+        <div class="cal-griglia" id="calGriglia"></div>
+        <div class="cal-comandi"><button type="button" class="btn btn-leggero piccolo" id="calOggi">Oggi</button></div>
+      </section>
+      <section class="cal-giornata">
+        <h2 id="calTitoloGiorno"></h2>
+        <div id="calElenco"></div>
+        <button type="button" class="btn btn-primario" id="calProgramma">${icona("piu")}<span>Programma un'intervista</span></button>
+      </section>
+      <div class="spazio-tabbar"></div>`;
+    document.getElementById("calPrima").onclick = () => cambiaMese(-1);
+    document.getElementById("calDopo").onclick = () => cambiaMese(1);
+    document.getElementById("calOggi").onclick = () => { calStato.giorno = oggi; calStato.mese = oggi.slice(0, 7); disegnaCalendario(); };
+    document.getElementById("calProgramma").onclick = () => programmaIntervista(calStato.giorno);
+    document.getElementById("calGriglia").onclick = (e) => {
+      const b = e.target.closest("[data-giorno]");
+      if (!b) return;
+      calStato.giorno = b.dataset.giorno;
+      if (calStato.giorno.slice(0, 7) !== calStato.mese) calStato.mese = calStato.giorno.slice(0, 7);
+      disegnaCalendario();
+    };
+    await disegnaCalendario();
+    cascata(vista.querySelectorAll(".titolo-grande, .riquadro, .cal-giornata"));
+  }
+  function cambiaMese(passo) {
+    const d = dataDaChiave(calStato.mese + "-01");
+    d.setMonth(d.getMonth() + passo);
+    calStato.mese = chiaveGiorno(d).slice(0, 7);
+    // il giorno scelto segue il mese: oggi se è in quel mese, altrimenti il primo
+    const oggi = chiaveGiorno(new Date());
+    calStato.giorno = oggi.slice(0, 7) === calStato.mese ? oggi : calStato.mese + "-01";
+    disegnaCalendario();
+  }
+  async function disegnaCalendario() {
+    const griglia = document.getElementById("calGriglia");
+    if (!griglia) return;
+    const conApp = (await DB.tutteLeSchede()).filter((s) => !s.esempio && appuntamentoDi(s))
+      .sort((a, b) => appuntamentoDi(a).localeCompare(appuntamentoDi(b)));
+    const perGiorno = new Map();
+    for (const s of conApp) { const k = appuntamentoDi(s).slice(0, 10); if (!perGiorno.has(k)) perGiorno.set(k, []); perGiorno.get(k).push(s); }
+    const primo = dataDaChiave(calStato.mese + "-01");
+    document.getElementById("calMese").textContent = primo.toLocaleDateString("it-IT", { month: "long", year: "numeric" });
+    const inizio = new Date(primo); inizio.setDate(1 - ((primo.getDay() + 6) % 7));   // dal lunedì
+    const oggi = chiaveGiorno(new Date());
+    const celle = [];
+    for (let i = 0; i < 42; i++) {
+      const d = new Date(inizio); d.setDate(inizio.getDate() + i);
+      const k = chiaveGiorno(d), n = (perGiorno.get(k) || []).length;
+      if (i >= 35 && k.slice(0, 7) !== calStato.mese) break;   // sesta riga solo se serve
+      const cl = ["cal-giorno-btn", k.slice(0, 7) !== calStato.mese ? "fuori" : "", k === oggi ? "oggi" : ""].filter(Boolean).join(" ");
+      const etichetta = `${d.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" })}${n ? `, ${n} ${n === 1 ? "intervista" : "interviste"}` : ""}`;
+      celle.push(`<button type="button" class="${cl}" data-giorno="${k}" aria-pressed="${k === calStato.giorno}" aria-label="${h(etichetta)}">
+        <span>${d.getDate()}</span><span class="cal-punti">${"<i></i>".repeat(Math.min(n, 3))}</span></button>`);
+    }
+    griglia.innerHTML = celle.join("");
+    const giorno = dataDaChiave(calStato.giorno);
+    document.getElementById("calTitoloGiorno").textContent = calStato.giorno === oggi ? `Oggi, ${giorno.toLocaleDateString("it-IT", { day: "numeric", month: "long" })}`
+      : giorno.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    const lista = perGiorno.get(calStato.giorno) || [];
+    document.getElementById("calElenco").innerHTML = lista.length ? `<ul class="elenco">${lista.map((s) => {
+      const nomeS = String(s.dati.nome || "").trim(), aziendaS = String(s.dati.azienda || "").trim(), paeseS = String(s.dati.paese || "").trim();
+      const sotto = [aziendaS ? nomeS : "", paeseS, s.fiera || ""].filter(Boolean).join(" · ");
+      return `<li><a class="riga" href="#scheda/${encodeURIComponent(s.id)}">
+        <span class="cal-ora">${h(appuntamentoDi(s).slice(11))}</span>
+        <span class="riga-corpo">
+          <span class="riga-titolo">${h(aziendaS || nomeS || (paeseS ? `Senza nome · ${paeseS}` : "Senza nome"))}</span>
+          <span class="riga-sotto">${h(sotto || "Contatto non indicato")}</span>
+        </span>
+        ${statoHtml(s)}
+      </a></li>`;
+    }).join("")}</ul>` : `<div class="vuoto"><strong>Nessuna intervista programmata</strong><span>Tocca «Programma un'intervista» per preparare la scheda di questo giorno.</span></div>`;
+  }
+  // Foglio «Programma un'intervista»: crea una bozza con i dati scritti e l'appuntamento
+  function programmaIntervista(giorno) {
+    const cApp = campoAppuntamento();
+    if (!cApp) { avviso("Questa versione della scheda non ha il campo dell'appuntamento", "errore"); return; }
+    const adesso = new Date();
+    const ora = giorno === chiaveGiorno(adesso) ? `${dueC(Math.min(adesso.getHours() + 1, 23))}:00` : "09:00";
+    const campi = Object.fromEntries(IF.tuttiICampi(S).map((c) => [c.id, c]));
+    const et = (id, riserva) => h((campi[id] && campi[id].etichetta) || riserva);
+    const { d, chiudi } = apriFoglio(`
+      <h2>Programma un'intervista</h2>
+      <p>Si crea una bozza con questi dati: la trovi qui e in «Interviste», e la completi durante l'intervista.</p>
+      <div class="cal-modulo">
+        <div class="campo"><label class="etichetta" for="progQuando">Giorno e ora<span class="obbligatorio" aria-label="obbligatorio">*</span></label>
+          <input id="progQuando" type="datetime-local" value="${giorno}T${ora}"></div>
+        <div class="campo"><label class="etichetta" for="progEvento">Evento</label>
+          <input id="progEvento" type="text" value="${h(IF.impostazioni.fiera || "")}" autocomplete="off"></div>
+        ${campi.azienda ? `<div class="campo"><label class="etichetta" for="progAzienda">${et("azienda", "Azienda")}</label><input id="progAzienda" type="text" autocomplete="off"></div>` : ""}
+        ${campi.nome ? `<div class="campo"><label class="etichetta" for="progNome">${et("nome", "Nome e cognome")}</label><input id="progNome" type="text" autocomplete="off"></div>` : ""}
+        ${campi.paese ? `<div class="campo"><label class="etichetta" for="progPaese">${et("paese", "Paese")}</label><input id="progPaese" type="text" autocomplete="off"></div>` : ""}
+        ${campi.note_incontro ? `<div class="campo"><label class="etichetta" for="progNote">Note</label><textarea id="progNote" rows="3"></textarea></div>` : ""}
+        <p class="nota" id="progErrore" role="alert" hidden></p>
+      </div>
+      <div class="dialogo-azioni"><button class="btn btn-secondario" type="button" id="progNo">Annulla</button>
+        <button class="btn btn-primario" type="button" id="progSi">Crea la bozza</button></div>`);
+    d.querySelector("#progNo").onclick = chiudi;
+    d.querySelector(".dialogo-velo").onclick = chiudi;
+    const val = (id) => { const el = d.querySelector("#" + id); return el ? el.value.trim() : ""; };
+    d.querySelector("#progSi").onclick = async () => {
+      const quando = val("progQuando");
+      if (!RE_DATAORA.test(quando)) {
+        const e = d.querySelector("#progErrore"); e.textContent = "Scrivi il giorno e l'ora dell'intervista."; e.hidden = false;
+        d.querySelector("#progQuando").focus(); return;
+      }
+      const dati = { [cApp.id]: quando };
+      if (val("progAzienda")) dati.azienda = val("progAzienda");
+      if (val("progNome")) dati.nome = val("progNome");
+      if (val("progPaese")) dati.paese = val("progPaese");
+      if (val("progNote")) dati.note_incontro = val("progNote");
+      const creata = new Date().toISOString();
+      const s = {
+        id: IF.uuid(), creataIl: creata, modificataIl: creata, intervistaIl: creata,
+        fiera: val("progEvento"), compilatrice: IF.impostazioni.compilatrice || "",
+        dati, stato: "bozza", versione: 1, versioneInviata: 0, datiInviatiVersione: 0,
+        remoteId: null, allegatiDaRimuovere: []
+      };
+      await DB.salvaScheda(s);
+      chiudi();
+      calStato.giorno = quando.slice(0, 10); calStato.mese = quando.slice(0, 7);
+      await disegnaCalendario();
+      aggiornaTabbar();
+      avviso("Bozza creata: la trovi anche in «Interviste»", "ok");
+    };
+    setTimeout(() => { const el = d.querySelector("#progAzienda") || d.querySelector("#progQuando"); if (el) el.focus({ preventScroll: true }); }, 350);
+  }
+
   async function vistaRiepilogo() {
     barraPrincipale();
     const tutte = await DB.tutteLeSchede();
@@ -15389,7 +15684,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     const completezza = tot ? Math.round(schede.reduce((a, s) => a + IF.completamento(s.dati, S).percento, 0) / tot) : 0;
 
     vista.innerHTML = `
-      <header class="titolo-grande"><h1>Riepilogo</h1><p>${h(fiera && tutte.some((s) => s.fiera === fiera) ? fiera : "Tutte le fiere")} · schede su questo telefono</p></header>
+      <header class="titolo-grande"><h1>Riepilogo</h1><p>${h(fiera && tutte.some((s) => s.fiera === fiera) ? fiera : "Tutti gli eventi")} · schede su questo telefono</p></header>
       ${!tot ? `<div class="vuoto"><strong>Ancora nessun dato</strong><span>Il riepilogo si riempie man mano che compili le interviste.</span></div>` : `
       <div class="cifre">
         <div class="cifra"><span class="valore" data-n="${tot}">${tot}</span><span class="nome">Interviste</span></div>
@@ -15459,8 +15754,8 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     vista.innerHTML = `
       <header class="titolo-grande"><h1>Impostazioni</h1></header>
       <section class="gruppo">
-        <h2>Fiera e compilatrice</h2>
-        <div class="campo"><label class="etichetta" for="impFiera">Fiera</label>
+        <h2>Evento e compilatrice</h2>
+        <div class="campo"><label class="etichetta" for="impFiera">Evento</label>
           <input id="impFiera" type="text" value="${h(IF.impostazioni.fiera)}" autocomplete="off"></div>
         <div class="campo"><label class="etichetta" for="impComp">Compilata da</label>
           <input id="impComp" type="text" value="${h(IF.impostazioni.compilatrice)}" ${sp && u ? "readonly" : ""} autocomplete="off">
@@ -15472,7 +15767,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
         <h2>Account</h2>
         ${u ? `<p class="avviso ok">${icona("spunta")}<span>Telefono collegato all'account di <strong>${h(u.nome)}</strong>${u.username ? ` (${h(u.username)})` : ""}</span></p>` : ""}
         <button class="btn btn-secondario" type="button" id="btnCollegaImp">${icona("qr")}<span>Inquadra un altro QR</span></button>
-        <p class="nota">Serve solo se in sede ti danno un nuovo QR (per esempio dopo un cambio di telefono) o se il telefono passa a un'altra collega. Le schede già salvate restano qui.</p>
+        <p class="nota">Serve solo se in sede ti danno un nuovo QR (per esempio dopo un cambio di telefono) o se il telefono passa a un'altra collega. Le schede già salvate restano qui, ma in sede entrano con il nome dell'account collegato quando le esporti: se il telefono passa a un'altra collega, prima esporta tutto.</p>
       </section>
       <section class="gruppo">
         <h2>Passaggio in sede</h2>
@@ -15517,7 +15812,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
 
       <section class="gruppo">
         <h2>Lettura dei biglietti</h2>
-        <p>La foto del biglietto da visita si legge sul telefono, anche senza rete. La prima volta si scarica il motore di lettura (circa 8 MB): meglio farlo prima della fiera, con il Wi-Fi.</p>
+        <p>La foto del biglietto da visita si legge sul telefono, anche senza rete. La prima volta si scarica il motore di lettura (circa 8 MB): meglio farlo prima dell'evento, con il Wi-Fi.</p>
         <p class="${ocrPronto ? "avviso ok" : "nota"}" id="ocrStatoImp">${ocrPronto ? `${icona("spunta")}<span>Pronta su questo telefono${window.SIM_OCR ? " (simulata in questa prova)" : ""}</span>` : "Non ancora scaricata su questo telefono."}</p>
         ${ocrPronto ? "" : `<button class="btn btn-secondario" type="button" id="btnPreparaOcr">Scarica ora la lettura dei biglietti</button>`}
       </section>
@@ -15702,10 +15997,17 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     barraPrincipale();
     const testa = `<header class="titolo-grande"><h1>Info</h1></header>
       <div class="schede-info" role="tablist" aria-label="Pagine di Info">
-        <a class="scheda-info" role="tab" href="#info" aria-selected="${pagina === "prezzi"}">Prezzi Assut</a>
+        <a class="scheda-info" role="tab" href="#info" aria-selected="${pagina === "prezzi"}">Prezzi</a>
         <a class="scheda-info" role="tab" href="#info-rete" aria-selected="${pagina === "rete"}">Rete commerciale</a>
+        <a class="scheda-info" role="tab" href="#info-registrazioni" aria-selected="${pagina === "registrazioni"}">Registrazioni</a>
       </div>`;
     if (pagina === "rete") return vistaRete(testa);
+    if (pagina === "registrazioni") {
+      vista.innerHTML = `${testa}
+        <div class="lavori-in-corso">${icona("cantiere")}<strong>Work in progress</strong><span>Questa sezione è in preparazione.</span></div>
+        <div class="spazio-tabbar"></div>`;
+      return;
+    }
     const prezzi = await DB.leggi("info-prezzi", {});
     const aperti = new Set(await DB.leggi("info-gruppi-aperti", []));
     const gruppi = INFO.prezzi.gruppi;
@@ -15832,7 +16134,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     const cartaPaese = (nome, righe, conMappa) => {
       const dist = R.distributori[nome] || [];
       return `<article class="carta-paese" data-paese="${h(nome)}">
-        <header><h2>${h(nome)}</h2><span class="area-paese">${h(nomeArea[righe[0].area] || righe[0].area)}</span></header>
+        <header><h2>${bandiera(righe[0].iso)}${h(nome)}</h2><span class="area-paese">${h(nomeArea[righe[0].area] || righe[0].area)}</span></header>
         ${righe.map((r) => `<div class="accordo-paese">
           <span class="pillola-accordo ${r.accordo}"><i class="pallino-accordo ${r.accordo}"></i>${h(R.accordi[r.accordo] || r.accordo)}</span>
           <div class="linee">${r.linee.map(lineaHtml).join("")}</div>
@@ -16082,8 +16384,22 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     const sogliaMB = (CFG.esportazione && CFG.esportazione.avvisoMB) || 20;
     d.querySelector("#espTesto").innerHTML = `File pronto: <strong>${schede.length} ${schede.length === 1 ? "scheda" : "schede"}</strong>${nAllegati ? `, ${nAllegati} ${nAllegati === 1 ? "allegato" : "allegati"}` : ""} (${mb < 0.1 ? "meno di 0,1" : mb.toFixed(1).replace(".", ",")} MB).<br><span class="nota">${h(file.name)}</span>
       ${mb > sogliaMB ? `<span class="avviso attenzione" id="espGrande" style="margin-top:10px">${icona("attenzione")}<span>File grande (${Math.round(mb)} MB): con l'email potrebbe non partire. Mandalo con Teams, oppure esporta in due volte togliendo la spunta a metà delle schede.</span></span>` : ""}`;
-    d.querySelector("#espAzioni").innerHTML = `<button class="btn btn-secondario" type="button" id="espScarica">Salva sul telefono</button>
-      ${condivisibile ? `<button class="btn btn-primario" type="button" id="espCondividi">Invia o salva…</button>` : ""}`;
+    const azioniFile = () => {
+      d.querySelector("#espAzioni").innerHTML = `<button class="btn btn-secondario" type="button" id="espScarica">Salva sul telefono</button>
+        ${condivisibile ? `<button class="btn btn-primario" type="button" id="espCondividi">Invia o salva…</button>` : ""}`;
+      d.querySelector("#espScarica").onclick = scarica;
+      const bc = d.querySelector("#espCondividi");
+      if (bc) bc.onclick = async () => {
+        try { await navigator.share({ files: [file], title: "Interviste Fiera", text: file.name }); chiedi("inviato o salvato"); }
+        catch (e) {
+          if (e && e.name === "AbortError") { avviso("Esportazione annullata: le schede restano da esportare", "info"); return; }
+          avviso("Condivisione non riuscita: uso «Salva sul telefono»", "info"); scarica();
+        }
+      };
+    };
+    if (!condivisibile) d.querySelector("#espTesto").insertAdjacentHTML("beforeend", `<span class="nota" style="display:block;margin-top:8px">Su questo telefono «Invia o salva…» non c'è: il file va nella cartella dei download (Download, o File su iPhone). Da lì mandalo in sede con email o Teams.</span>`);
+    // Le schede diventano «Esportata» solo quando l'operatrice conferma che il file c'è davvero:
+    // il telefono non può sapere se il salvataggio o l'invio sono andati a buon fine.
     const fatto = async (come) => {
       await IF.Esporta.segnaEsportate(schede);
       chiudi();
@@ -16091,29 +16407,30 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       if (vistaCorrente() === "impostazioni") vistaImpostazioni(); else disegnaElenco();
       aggiornaStrisciaInvio();
     };
+    const chiedi = (come) => {
+      const z = d.querySelector("#espAzioni");
+      z.innerHTML = `<p style="margin:0 0 4px;grid-column:1 / -1"><strong>Il file è stato ${come === "file salvato sul telefono" ? "salvato" : "salvato o mandato"}?</strong><br><span class="nota">Rispondi «Sì» solo se lo vedi nei download o tra i messaggi inviati. Con «No» le schede restano «Da esportare» e puoi riprovare.</span></p>
+        <button class="btn btn-secondario" type="button" id="espNoFile">No, riprova</button>
+        <button class="btn btn-primario" type="button" id="espSiFile">Sì</button>`;
+      z.querySelector("#espNoFile").onclick = azioniFile;
+      z.querySelector("#espSiFile").onclick = () => fatto(come);
+    };
     const scarica = () => {
       const a = document.createElement("a");
       a.href = URL.createObjectURL(file); a.download = file.name;
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(() => URL.revokeObjectURL(a.href), 60000);
-      return fatto("file salvato sul telefono");
+      chiedi("file salvato sul telefono");
     };
-    d.querySelector("#espScarica").onclick = scarica;
-    const bc = d.querySelector("#espCondividi");
-    if (bc) bc.onclick = async () => {
-      try { await navigator.share({ files: [file], title: "Interviste Fiera", text: file.name }); await fatto(""); }
-      catch (e) {
-        if (e && e.name === "AbortError") { avviso("Esportazione annullata: le schede restano da esportare", "info"); return; }
-        avviso("Condivisione non riuscita: uso «Salva sul telefono»", "info"); await scarica();
-      }
-    };
+    azioniFile();
   }
 
   // La sera (dalle 18), aprendo l'app con schede da esportare, un promemoria una volta al giorno
   async function promemoriaSerale() {
     const ora = new Date();
     if (ora.getHours() < 18) return;
-    const oggi = ora.toISOString().slice(0, 10);
+    const due = (n) => String(n).padStart(2, "0");
+    const oggi = `${ora.getFullYear()}-${due(ora.getMonth() + 1)}-${due(ora.getDate())}`;   // giorno locale, non UTC
     if ((await DB.leggi("promemoria-esporta", "")) === oggi) return;
     const c = await conteggi();
     if (!c.in_coda) return;
@@ -16170,6 +16487,8 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
       doppiaspunta: '<path d="M2 12.5l4.5 4.5L16 7.5"/><path d="M11 16.5l.5.5L21 7.5"/>',
       attenzione: '<path d="M12 9v4.5M12 17v.01"/><path d="M10.3 3.9L2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/>',
       info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/>',
+      calendario: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/>',
+      cantiere: '<path d="M10 3h4l5.5 16h-15z"/><path d="M7.6 10h8.8M6.2 14.5h11.6M3 20.5h18"/>',
       scintilla: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>',
       qr: '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v.01M14 20h.01M17 17h3v3h-3z"/>'
     }[n] || "";
