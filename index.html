@@ -3,7 +3,7 @@
 <!-- Interviste Fiera – app del telefono in un unico file (generato da strumenti/costruisci_app.py). I campi della scheda sono nello script con id schema-scheda. -->
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-VVTRzSsISOrc2zA/8XnAf9KOnmEQe7qCFrMQCpzTZFE=' 'sha256-EMuToTPSYJrcOL2Y3uB25W4wLP0JmZ0E9xCNj4C15GU=' 'sha256-Hk/OwDrj6t07v9+B6bFzTBNgcFO8mTRvpPWmD+TZAwc=' 'sha256-PqG9z1dyJK2w6mwcAjlHnEeTSi4EQXI4XZLuKw1wx9Y=' 'sha256-0dqxe54SRrBVRi3hKIvfJxxUQpIA9LF9uoWXek10q94=' 'sha256-bna9o8oqfQkWjhmLbeF0P074UlkqOAmJkh3WGl9rMmI=' 'sha256-sDMUvs7/UQlZ4Te/NcxxXzXTMhar3GORbyM3+hCoi6Q=' 'sha256-hwVksVTLJal5nGiUXwmaCInLRWkAHsLLTBiLEeuI/68=' 'sha256-jvAyMjTSooxJzDDCwd1lTM1KYGElOC6WlfJP82vZgMc=' 'sha256-xNivlCXKH5r9vrm7NvMvsg9xDE0PJpOzNIGi52L1aGo=' 'sha256-sjdsNrHvNfObz2DBzWSdZRCgIcl1b5M1ofhxSoN6pRY=' 'sha256-Fog4vmyLGq7mhRjYaUxcAdJqUKgAq+CsTdZ7qo7eQxY=' 'sha256-SZcAUWGfdCdYCGkl4WfXskRowuqaqSU/pGmancajX14=' 'sha256-s4mKvZxmN/L6xq7nlpEsGvHHxcw1GgoscwGf5cD+Ho0=' 'sha256-Qg0C0HMipaIDaOQfsqxbFJ74/NIPhjgxqbkJWaprErk=' 'sha256-kvcpVdj95776UG6efGmq4z7mZMCtKzSLGV9z2zPrvdI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-VVTRzSsISOrc2zA/8XnAf9KOnmEQe7qCFrMQCpzTZFE=' 'sha256-EMuToTPSYJrcOL2Y3uB25W4wLP0JmZ0E9xCNj4C15GU=' 'sha256-bv4GntNyuNi9ZoQ1cT+xtmyLPDDY/5baKALPc6UKBnQ=' 'sha256-VXwHvfgTP/0PbMHTmxL3lSgpp09ITu3G0DgPr8NDf1o=' 'sha256-0dqxe54SRrBVRi3hKIvfJxxUQpIA9LF9uoWXek10q94=' 'sha256-bna9o8oqfQkWjhmLbeF0P074UlkqOAmJkh3WGl9rMmI=' 'sha256-sDMUvs7/UQlZ4Te/NcxxXzXTMhar3GORbyM3+hCoi6Q=' 'sha256-hwVksVTLJal5nGiUXwmaCInLRWkAHsLLTBiLEeuI/68=' 'sha256-jvAyMjTSooxJzDDCwd1lTM1KYGElOC6WlfJP82vZgMc=' 'sha256-xNivlCXKH5r9vrm7NvMvsg9xDE0PJpOzNIGi52L1aGo=' 'sha256-sjdsNrHvNfObz2DBzWSdZRCgIcl1b5M1ofhxSoN6pRY=' 'sha256-Fog4vmyLGq7mhRjYaUxcAdJqUKgAq+CsTdZ7qo7eQxY=' 'sha256-SZcAUWGfdCdYCGkl4WfXskRowuqaqSU/pGmancajX14=' 'sha256-s4mKvZxmN/L6xq7nlpEsGvHHxcw1GgoscwGf5cD+Ho0=' 'sha256-Qg0C0HMipaIDaOQfsqxbFJ74/NIPhjgxqbkJWaprErk=' 'sha256-A000oIP8yHVOJpv0nMCNN7YEeJCfkWZvP7BcRWhqXYc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <title>Interviste Fiera</title>
   <meta name="theme-color" content="#0F1115" media="(prefers-color-scheme: dark)">
@@ -11206,7 +11206,7 @@ window.APP_CONFIG = {
   modalita: "file",
 
   nomeApp: "Interviste Fiera",
-  versioneApp: "1.8.1",
+  versioneApp: "1.8.2",
 
   // Indirizzo delle funzioni del server, relativo alla pagina dell'app (/app/ -> /api/).
   server: {
@@ -11243,7 +11243,7 @@ window.APP_CONFIG = {
 </script>
   <script id="schema-scheda">
 window.SCHEDA_SCHEMA = {
-  "versione": 4,
+  "versione": 5,
   "nota": "Unica fonte dei campi della scheda: la usano l'app e il gestionale. Dopo il segno = deve restare JSON valido (niente commenti). Ricavata dalla scheda CONTATTI cartacea. Opzioni dei campi: 'stile' ('priorita' = colore di priorita' sulle schede, 'livello' = indicatore a tacche; la prima opzione e' la piu' alta), 'obbligatorio', 'dipendeDa' (mostra il campo solo se un altro campo ha un certo valore), 'filtro' (filtro nel gestionale), 'colonna' (colonna nell'elenco del gestionale), 'nota' (campo di note facoltativo: non conta nella completezza della scheda), 'facoltativo' (campo che non conta nella completezza), 'aiuto' (testo di esempio dentro il campo). Tipo 'dataora' = giorno e ora (AAAA-MM-GGTHH:MM, ora del telefono). Il nome 'sp' e' un nome interno senza spazi: non cambiarlo.",
   "titoloScheda": ["azienda", "nome"],
   "sezioni": [
@@ -11258,7 +11258,7 @@ window.SCHEDA_SCHEMA = {
         {"id": "paese", "etichetta": "Paese", "tipo": "testo", "obbligatorio": true, "sp": "Paese"},
         {"id": "email", "etichetta": "Email", "tipo": "email", "sp": "Email"},
         {"id": "telefono", "etichetta": "Telefono", "tipo": "telefono", "sp": "Telefono"},
-        {"id": "identificazione", "etichetta": "Identificazione", "tipo": "sceltamultipla", "filtro": true, "colonna": true, "opzioni": ["Potenziale cliente", "Fornitore", "Qualità/Regolatorio", "R&D", "Contatto già noto", "Cliente", "Lead", "Prospect"], "sp": "Identificazione"},
+        {"id": "identificazione", "etichetta": "Identificazione", "tipo": "sceltamultipla", "filtro": true, "colonna": true, "opzioni": ["Fornitore", "Qualità/Regolatorio", "R&D", "Contatto già noto", "Cliente", "Lead", "Prospect"], "opzioniTolte": ["Potenziale cliente"], "sp": "Identificazione"},
         {"id": "identificazione_note", "etichetta": "Note sull'identificazione", "tipo": "testolungo", "nota": true, "aiuto": "Note sull'identificazione", "sp": "IdentificazioneNote"},
         {"id": "note_contatto", "etichetta": "Note", "tipo": "testolungo", "nota": true, "sp": "NoteContatto"}
       ]
@@ -14477,7 +14477,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
     };
     const esempi = [
       base(95, { nome: "Contatto di esempio", azienda: "Esempio Ospedale Nord", ruolo: "Responsabile acquisti", paese: "Germania",
-        modalita: "Evento", nostra_fabbricazione: ["Suture", "Emostatico"], identificazione: ["Potenziale cliente"],
+        modalita: "Evento", nostra_fabbricazione: ["Suture", "Emostatico"], identificazione: ["Cliente"],
         interesse: "Interesse forte e concreto", giudizio: "A – Ottimo / alto potenziale",
         nota_finale: "Scheda di esempio, già importata in sede.", azione_followup: "Inviare listino" }, "importata"),
       base(30, { nome: "Fornitore di esempio", azienda: "Esempio Componenti Srl", paese: "Italia",
@@ -15581,7 +15581,7 @@ window.IF_MAPPA = {"larghezza":1000,"altezza":448,"paesi":{"100":{"n":"Bulgaria"
         return `<div class="campo${inFila ? " in-fila" : ""}${lunghe ? " risposte-lunghe" : ""}" data-id="${c.id}" style="--n:${c.opzioni.length}">
           <span class="etichetta" id="${id}_l">${h(c.etichetta)}${obb}${c.tipo === "sceltamultipla" ? ` <span class="suggerimento">più risposte</span>` : ""}</span>
           <div class="scelte" role="group" aria-labelledby="${id}_l" data-campo="${c.id}" data-tipo="${c.tipo}">
-            ${c.opzioni.map((o, i) => {
+            ${[...c.opzioni, ...(c.opzioniTolte || []).filter((o) => sel.includes(o))].map((o, i) => {   // 1.8.2: le scelte tolte restano solo dove erano già segnate
               const extra = c.stile === "priorita" ? prioritaHtml({ [c.id]: o }) : c.stile === "livello" ? taccheHtml(c.opzioni.length - i, c.opzioni.length) : "";
               const dp = c.stile === "priorita" ? ` data-p="${Math.min(i + 1, 4)}"` : "";
               return `<button type="button" class="scelta"${dp} data-valore="${h(o)}" aria-pressed="${sel.includes(o)}">${extra}<span>${h(o)}</span></button>`;
